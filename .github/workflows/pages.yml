@@ -1,0 +1,41 @@
+name: Publicar no Pages
+
+on:
+  push:
+    branches: [main, master]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - id: pages
+        uses: actions/configure-pages@v5
+      - name: Gerar manifest e site
+        env:
+          BASE_URL: ${{ steps.pages.outputs.base_url }}
+        run: |
+          SCRIPT=$(find . -path '*/scripts/build-pages.mjs' -not -path '*/node_modules/*' | head -n 1)
+          node "$SCRIPT"
+          mv "$(dirname "$SCRIPT")/../dist" "$RUNNER_TEMP/site"
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: ${{ runner.temp }}/site
+      - id: deploy
+        uses: actions/deploy-pages@v4
