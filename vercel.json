@@ -1,6 +1,8 @@
 {
-  "buildCommand": "npm run build:pages",
+  "framework": null,
+  "buildCommand": "node scripts/build-pages.mjs",
   "outputDirectory": "dist",
+  "installCommand": "echo skip",
   "headers": [
     {
       "source": "/(.*)",
