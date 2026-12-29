@@ -168,6 +168,20 @@ export function buildMetaResponse(data, type, id, baseUrl) {
       genres: [channel.group],
       releaseInfo: `Canal ${channel.num}`,
       behaviorHints: { isLive: true },
+      videos: [
+        {
+          id: channel.id,
+          title: channel.name,
+          released: new Date().toISOString(),
+          streams: [
+            {
+              name: channel.status === 'live' ? 'Ao Vivo' : 'Ao Vivo · Instável',
+              title: `${channel.name} · Canal ${channel.num}`,
+              url: channel.m3u8,
+            },
+          ],
+        },
+      ],
     },
   };
 }
