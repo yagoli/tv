@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" role="img" aria-label="Logo indisponível">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1f1c"/>
+      <stop offset="1" stop-color="#12352e"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="180" fill="url(#g)"/>
+  <rect x="1" y="1" width="318" height="178" fill="none" stroke="#4be3b0" stroke-opacity=".35" stroke-width="2"/>
+  <circle cx="160" cy="78" r="34" fill="none" stroke="#4be3b0" stroke-width="4"/>
+  <path d="M150 60l30 18-30 18z" fill="#ffb84d"/>
+  <text x="160" y="146" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" fill="#dff8f1" letter-spacing="1">CanaisBR Ao Vivo</text>
+</svg>

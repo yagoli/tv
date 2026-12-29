@@ -1,0 +1,19 @@
+{
+  "name": "canaisbr-stremio-addon",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Addon não oficial do Stremio com 354 canais ao vivo em português, publicado como site estático no GitHub Pages e como serviço Node na nuvem.",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test",
+    "import:data": "node scripts/import-data.mjs",
+    "fetch:logos": "node scripts/fetch-logos.mjs",
+    "build:pages": "node scripts/build-pages.mjs",
+    "validate": "node --test && node scripts/build-pages.mjs"
+  }
+}

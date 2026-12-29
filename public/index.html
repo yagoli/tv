@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CanaisBR Ao Vivo — Addon de canais ao vivo para Stremio</title>
+  <meta name="description" content="Addon não oficial para Stremio com 354 canais ao vivo em português, organizados em 9 categorias. Instale em segundos e assista onde quiser.">
+  <meta name="theme-color" content="#07110f">
+  <meta property="og:title" content="CanaisBR Ao Vivo — Stremio Addon">
+  <meta property="og:description" content="354 canais ao vivo em português dentro do Stremio. Instalação em um clique.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/og.png">
+  <link rel="icon" type="image/png" href="assets/logo.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#canais">Pular para os canais</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="CanaisBR Ao Vivo — início">
+        <img src="assets/logo.png" width="40" height="40" alt="">
+        <span class="brand-text"><strong>CanaisBR</strong><small>Stremio Addon</small></span>
+      </a>
+      <nav class="site-nav" aria-label="Navegação principal">
+        <a href="#canais">Canais</a>
+        <a href="#instalar">Como instalar</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <a class="btn btn-small btn-primary" data-install href="manifest.json">Instalar no Stremio</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero container" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="pulse" aria-hidden="true"></span> Addon não oficial · 354 canais ao vivo</p>
+        <h1 id="hero-title">Seus canais ao vivo, <span class="grad">dentro do Stremio.</span></h1>
+        <p class="lead">TV aberta, filmes, séries, esportes, notícias, música e muito mais — organizados em 9 categorias e prontos para tocar no seu player.</p>
+
+        <div class="hero-actions">
+          <a class="btn btn-primary btn-large" data-install href="manifest.json">
+            <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg>
+            Instalar no Stremio
+          </a>
+          <a class="btn btn-ghost btn-large" data-web href="https://web.stremio.com/" target="_blank" rel="noopener noreferrer">Abrir no Stremio Web</a>
+        </div>
+
+        <div class="manifest-box">
+          <div class="manifest-label">URL do manifest</div>
+          <div class="manifest-row">
+            <code id="manifest-url">Carregando…</code>
+            <button class="btn btn-copy" id="copy-manifest" type="button">Copiar</button>
+          </div>
+          <p class="copy-status" id="copy-status" role="status" aria-live="polite"></p>
+        </div>
+
+        <p class="hero-note">Grátis, sem cadastro e sem instalar nada neste site. Compatível com Stremio Desktop, Android, Smart TV e Web.</p>
+      </div>
+
+      <div class="hero-visual" aria-hidden="true">
+        <div class="screen">
+          <div class="screen-top">
+            <div class="dots"><span></span><span></span><span></span></div>
+            <span class="live-tag">AO VIVO</span>
+          </div>
+          <div class="screen-main">
+            <div class="screen-glow"></div>
+            <img src="assets/logo.png" width="96" height="96" alt="">
+            <div class="screen-title">CanaisBR</div>
+            <div class="screen-sub">355 canais na fonte · 354 disponíveis</div>
+          </div>
+          <div class="screen-stats">
+            <div><strong>345</strong><span>estáveis</span></div>
+            <div><strong>9</strong><span>categorias</span></div>
+            <div><strong>24h</strong><span>ao vivo</span></div>
+          </div>
+        </div>
+        <div class="float-card float-one"><strong>Esportes</strong><span>27 canais</span></div>
+        <div class="float-card float-two"><strong>Notícias</strong><span>14 canais</span></div>
+        <div class="float-card float-three"><strong>Música</strong><span>36 canais</span></div>
+      </div>
+    </section>
+
+    <section class="container stats" aria-label="Números do catálogo">
+      <div class="stat"><strong id="stat-channels">354</strong><span>canais disponíveis</span></div>
+      <div class="stat"><strong id="stat-groups">9</strong><span>categorias</span></div>
+      <div class="stat"><strong id="stat-stable">345</strong><span>sinais estáveis no teste</span></div>
+      <div class="stat"><strong id="stat-unstable">9</strong><span>sinais instáveis sinalizados</span></div>
+    </section>
+
+    <section class="section container" id="canais" aria-labelledby="canais-title">
+      <div class="section-head">
+        <div>
+          <p class="kicker">Diretório completo</p>
+          <h2 id="canais-title">Escolha um canal e dê play</h2>
+          <p class="section-desc">Busque pelo nome ou número, filtre por categoria e abra direto no Stremio. A disponibilidade é verificada na fonte e indicada em cada card.</p>
+        </div>
+      </div>
+
+      <div class="toolbar">
+        <label class="search-field">
+          <span class="sr-only">Buscar canal</span>
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M10.5 3a7.5 7.5 0 105.06 13.05l4.2 4.2 1.42-1.42-4.2-4.2A7.5 7.5 0 0010.5 3zm0 2a5.5 5.5 0 110 11 5.5 5.5 0 010-11z" fill="currentColor"/></svg>
+          <input id="search-input" type="search" placeholder="Buscar por nome, número ou categoria…" autocomplete="off" spellcheck="false">
+        </label>
+        <label class="select-field">
+          <span class="sr-only">Filtrar por status</span>
+          <select id="status-select">
+            <option value="all">Todos os sinais</option>
+            <option value="live">Somente estáveis</option>
+            <option value="unstable">Somente instáveis</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="chips" id="group-chips" role="group" aria-label="Filtrar por categoria"></div>
+
+      <p class="results-line" id="results-count" role="status" aria-live="polite">Carregando canais…</p>
+
+      <div class="channel-grid" id="channel-grid"></div>
+      <div class="empty-state" id="empty-state" hidden>
+        <strong>Nenhum canal encontrado.</strong>
+        <span>Tente outro nome, número ou remova os filtros.</span>
+        <button class="btn btn-ghost btn-small" id="clear-filters" type="button">Limpar filtros</button>
+      </div>
+    </section>
+
+    <section class="section container" id="instalar" aria-labelledby="instalar-title">
+      <div class="section-head center">
+        <div>
+          <p class="kicker">Em menos de um minuto</p>
+          <h2 id="instalar-title">Como instalar</h2>
+        </div>
+      </div>
+      <ol class="steps">
+        <li class="step">
+          <span class="step-num">1</span>
+          <h3>Clique em instalar</h3>
+          <p>O botão abre o Stremio com a URL deste manifest. Se preferir, copie o link e cole em <em>Addons → Install from URL</em>.</p>
+        </li>
+        <li class="step">
+          <span class="step-num">2</span>
+          <h3>Abra o catálogo</h3>
+          <p>No Stremio, entre em <em>Discover</em> ou <em>Board</em> e escolha um dos catálogos “CanaisBR”.</p>
+        </li>
+        <li class="step">
+          <span class="step-num">3</span>
+          <h3>Escolha e assista</h3>
+          <p>Selecione o canal. A transmissão ao vivo abre direto no player; canais instáveis aparecem identificados.</p>
+        </li>
+      </ol>
+      <div class="callout">
+        <strong>Não abre no navegador?</strong>
+        <span>Use “Abrir no Stremio Web” no topo, ou copie a URL do manifest e instale manualmente pelo app. No celular, o Stremio precisa estar instalado.</span>
+      </div>
+    </section>
+
+    <section class="section container" id="faq" aria-labelledby="faq-title">
+      <div class="section-head center">
+        <div>
+          <p class="kicker">Dúvidas rápidas</p>
+          <h2 id="faq-title">Perguntas frequentes</h2>
+        </div>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>O addon hospeda os canais?</summary>
+          <p>Não. Este projeto é um catálogo para o Stremio: ele organiza e entrega os endereços HLS fornecidos na lista. O vídeo é carregado diretamente do servidor de origem, então a disponibilidade depende dessa fonte.</p>
+        </details>
+        <details>
+          <summary>Por que alguns canais estão marcados como instáveis?</summary>
+          <p>No último teste, 9 dos 354 canais responderam de forma instável. Eles continuam no catálogo com um aviso; se não abrirem, tente novamente mais tarde ou escolha outro canal.</p>
+        </details>
+        <details>
+          <summary>O que aconteceu com o canal 184?</summary>
+          <p>O canal “Canal N” retornou erro 404 no teste e por isso foi omitido do catálogo. Os dados de origem permanecem registrados no projeto para auditoria.</p>
+        </details>
+        <details>
+          <summary>GitHub Pages e servidor na nuvem são diferentes?</summary>
+          <p>Sim. A versão do GitHub Pages é estática: traz os 10 catálogos já montados, sem busca no servidor. A versão Node (Docker/Render) usa o mesmo addon com busca, filtro por categoria e paginação dinâmicos. A instalação no Stremio é igual nas duas.</p>
+        </details>
+        <details>
+          <summary>Este addon é oficial?</summary>
+          <p>Não. É um projeto comunitário sem vínculo com o Stremio ou com os canais. Os nomes e logos pertencem aos seus respectivos proprietários.</p>
+        </details>
+        <details>
+          <summary>Preciso de VPN ou conta paga?</summary>
+          <p>O addon é gratuito e não exige cadastro. Alguns canais podem ter restrição regional ou exigir que o conteúdo seja acessível na sua localização; isso é definido pela fonte, não pelo addon.</p>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="assets/logo.png" width="32" height="32" alt="">
+        <div>
+          <strong>CanaisBR Ao Vivo</strong>
+          <span>Addon comunitário para Stremio · v1.0.0</span>
+        </div>
+      </div>
+      <p class="footer-note">Disponibilidade verificada na fonte em 29/12/2026: 345 estáveis, 9 instáveis e 1 offline (Canal N). Sinais de terceiros podem mudar sem aviso. Projeto sem vínculo com o Stremio ou com os canais.</p>
+    </div>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,355 @@
+num	status	group	etv	name
+1	L	A	band	Band
+2	L	E	band_sports	Band Sports
+3	L	N	band_news	Band News
+4	L	A	band_rj	Band Rio de Janeiro
+5	L	A	band_sp	Band SP
+6	L	E	combate	Combate
+7	L	E	espn_brazil	ESPN 1
+8	L	E	espn_2	ESPN 2
+9	L	E	espn_3	ESPN 3
+10	L	E	espn_4	ESPN 4
+11	L	E	espn_5	ESPN 5
+12	L	E	espn_6	ESPN 6
+13	L	E	fifa_portuguese	FIFA+ Portuguese
+14	L	E	premiere_1	Premiere 1
+15	L	E	premiere_2	Premiere 2
+16	L	E	premiere_3	Premiere 3
+17	L	E	premiere_4	Premiere 4
+18	L	E	premiere_5	Premiere 5
+19	U	E	premiere_6	Premiere 6
+20	L	E	red_bull_tv_br	Red Bull TV BR
+21	L	E	sportv	Sportv
+22	L	E	sportv_2	Sportv 2
+23	L	E	sportv_3	Sportv 3
+24	L	E	ge_fast	ge Fast
+25	L	A	adesso_tv	Adesso TV
+26	L	A	araruna_tv	Araruna TV
+27	L	A	canal_sete	Canal Sete
+28	L	N	canal_uol	Canal UOL
+29	L	A	catve2	Catve2
+30	L	A	catve_fm	Catve FM
+31	L	A	catve_master_tv	Catve Master TV
+32	L	A	conectv_brasil	ConecTV Brasil
+33	L	A	conexao_tv	Conexao TV
+34	L	A	cultura_fast	Cultura Fast
+35	L	A	demais_tv	Demais TV
+36	L	A	ecotv	EcoTV
+37	L	A	eptv_campinas_globo	EPTV Campinas (Globo)
+38	L	A	eurochannel	Eurochannel
+39	L	A	eutv	EUTV
+40	L	A	fala_litoral	Fala Litoral
+41	L	A	globo_bahia	Globo Bahia
+42	U	A	globo_minas	Globo Minas
+43	L	A	globo_rj	Globo Rio de Janeiro
+44	L	A	globo_df	Globo DF
+45	L	N	globo_news	Globo News
+46	L	A	globo_amazonia	Globo Amazônia
+47	L	A	globo_ceara	Globo Ceará
+48	L	A	globo_espirito_santo	Globo Espírito Santo
+49	L	A	globo_goias	Globo Goiás
+50	L	A	globo_paraiba	Globo Paraíba
+51	L	A	globo_pernambuco	Globo Pernambuco
+52	L	A	globo_rio_grande_do_sul	Globo Rio Grande do Sul
+53	L	A	ntv_brazil	NTV (Brazil)
+54	L	A	o_dia_tv	O Dia TV
+55	L	A	porto_canal	Porto Canal
+56	L	A	primer_tv	Primer TV
+57	L	A	rbatv	RBATV
+58	L	A	record	Record
+59	L	A	record_rj	Record Rio de Janeiro
+60	L	N	record_news	Record News
+61	L	A	record_go	Record GO
+62	L	A	record_mg	Record MG
+63	L	A	record_sp	Record SP
+64	L	A	recordtv_sao_paulo	RecordTV Sao Paulo
+65	L	A	rede_brasil	Rede Brasil
+66	L	A	rede_familia	Rede Familia
+67	L	A	rede_meio_norte	Rede Meio Norte
+68	L	A	rede_ngt	Rede NGT
+69	L	A	rede_tv_mais	Rede TV! Mais
+70	L	A	rede_tv	REDETV!
+71	L	A	redetv_parana	RedeTV! Parana
+72	L	A	sbt	SBT
+73	L	A	sbt_interior	SBT Interior
+74	L	A	sbt_nacional	SBT Nacional
+75	L	A	sbt_nova_mutum	SBT Nova Mutum
+76	L	A	sbt_rj	SBT Rio de Janeiro
+77	L	N	sbt_news	SBT News
+78	L	A	sbt_sp	SBT SP
+79	L	A	rtp_mundo	RTP Mundo
+80	L	N	rtp_noticias	RTP Noticias
+81	L	A	sou_tv	SOU TV
+82	L	A	tele_6	TELE 6
+83	L	A	tv_brasil_oeste	TV Brasil Oeste
+84	L	A	tv_brics_portuguese	TV BRICS Portuguese
+85	L	A	tv_caravelas	TV Caravelas
+86	L	A	tv_comunitaria	TV Comunitaria
+87	L	A	tv_difusao	TV Difusao
+88	L	A	tv_grande_natal_hdtv_brasil	TV GRANDE NATAL HDTV BRASIL
+89	L	A	tv_guarapari	TV Guarapari
+90	L	A	tv_mais_marica	TV Mais Marica
+91	L	A	tv_marajoara	TV Marajoara
+92	L	A	tv_passo_fundo	TV Passo Fundo
+93	L	A	tv_petropolis	TV Petropolis
+94	L	A	tv_sao_raimundo	TV Sao Raimundo
+95	L	A	tvcom_maceio	TVCOM Maceio
+96	L	A	tvitape	TVitape
+97	L	A	tvlatinasat	TVLatinaSat
+98	L	A	tvnbn	TVNBN
+99	L	F	wedotv_amor	wedotv Amor
+100	L	A	canal_educacao	Canal Educacao
+101	L	A	canal_gov	Canal Gov
+102	L	A	tv_brasil	TV Brasil
+103	L	A	tv_cultura	TV Cultura
+104	L	A	cultura	TV Cultura 2
+105	L	A	tv_globo_sao_paulo	TV Globo Sao Paulo
+106	L	A	aratu_on	Aratu On
+107	L	A	canal_38	Canal 38
+108	L	N	j3news_tv	J3NEWS TV
+109	L	N	jovem_pan_news	Jovem Pan News
+110	L	V	plena_tv	Plena TV
+111	L	N	times_brasil	Times Brasil
+112	L	A	tv_brusque	TV Brusque
+113	L	A	tv_metropole	TV Metropole
+114	L	A	tv_senado_brazil	TV Senado (Brazil)
+115	L	N	veja_tv	VEJA+ TV
+116	L	N	canal_metropolitano_de_noticias	Canal Metropolitano de Noticias
+117	L	N	cnn_brasil	CNN Brasil
+118	L	N	cnn_money	CNN Money
+119	L	A	tv_camara	TV Camara
+120	L	I	adult_swim	Adult Swim
+121	L	I	babyfirst	BabyFirst
+122	L	D	discovery_channel	Discovery Channel
+123	L	I	discovery_kids	Discovery Kids
+124	L	D	discovery_theater	Discovery Theater
+125	L	D	discovery_turbo	Discovery Turbo
+126	L	D	discovery_world	Discovery World
+127	L	D	discovery_home_health	Discovery Home & Health
+128	L	D	discovery_id	Discovery ID
+129	L	D	discovery_science	Discovery Science
+130	U	I	disney_channel_latin_america	Disney Channel Latin America
+131	L	I	dreamworks_channel_latin_america_brazil	DreamWorks Channel Latin America Brazil
+132	L	I	dumdum	DumDum
+133	L	I	gloob	Gloob
+134	L	G	gospel_cartoon	Gospel Cartoon
+135	L	G	gospel_movie_tv	Gospel Movie TV
+136	L	G	kuriakos_kids	Kuriakos Kids
+137	L	G	kuriakos_cine	Kuriakos Cine
+138	U	G	kuriakos_music	Kuriakos Music
+139	L	G	kuriakos_tv	Kuriakos TV
+140	L	I	nickelodeon_brazil	Nickelodeon (Brazil)
+141	L	I	tooncast_brazil	Tooncast Brazil
+142	L	I	tv_ra_tim_bum	TV Rá Tim Bum
+143	L	A	tv_zoom	TV Zoom
+144	L	I	cartoon_network_latin_america_brazil	Cartoon Network
+145	L	I	cartoonito_latin_america_brazil	Cartoonito Latin America
+146	L	A	maisum	+MaisUm
+147	L	A	awtv	AWTV
+148	L	F	axn_brazil	AXN (Brazil)
+149	L	F	axn	AXN
+150	U	F	axn_movies	AXN Movies
+151	U	F	canal_brasil	Canal Brasil
+152	L	A	cindie_tv	CINDIE TV
+153	L	F	cinemax	Cinemax
+154	L	V	classique_tv	Classique TV
+155	L	F	hbo	HBO
+156	L	F	hbo_2	HBO 2
+157	L	F	hbo_family	HBO Family
+158	L	F	hbo_mundi	HBO Mundi
+159	L	F	hbo_plus	HBO Plus
+160	L	F	hbo_pop	HBO Pop
+161	U	F	hbo_signature	HBO Signature
+162	L	F	megapix	Megapix
+163	L	F	mytime_movie_network_brazil	MyTime Movie Network (Brazil)
+164	L	F	sony_channel_brazil	Sony Channel (Brazil)
+165	L	F	sony_movies	Sony Movies
+166	L	F	space	Space
+167	L	F	studio_universal_latin_america_brazil	Studio Universal Latin America Brazil
+168	L	F	tcm	TCM
+169	L	F	tcm_10_hd	TCM 10 HD
+170	L	F	telecine_cult	Telecine Cult
+171	L	F	telecine_fun	Telecine Fun
+172	L	F	telecine_pipoca	Telecine Pipoca
+173	L	F	telecine_premium	Telecine Premium
+174	L	F	telecine_action	Telecine Action
+175	L	F	tnt	TNT
+176	L	F	tnt_series	TNT Séries
+177	L	F	tnt_novelas	TNT Novelas
+178	L	F	warner_channel	Warner Channel
+179	L	F	tv_series	TV Series
+180	L	G	tv_universal	TV Universal
+181	L	V	1001_noites	1001 Noites
+182	L	D	ae	A&E
+183	L	F	amc	AMC
+185	L	V	play_tv	Play TV
+186	L	D	agrocanal	AgroCanal
+187	L	V	bem_mais_tv	Bem Mais TV
+188	L	V	canal_fdr	Canal FDR
+189	L	A	canal_futura	Canal Futura
+190	L	D	canal_rural	Canal Rural
+191	L	V	food_network_latin_america_brazil	Food Network Latin America Brazil
+192	L	D	history	History
+193	L	D	history_2_latin_america_brazil	History 2
+194	L	V	istv_brazil	ISTV (Brazil)
+195	L	A	rede_minas	Rede Minas
+196	L	G	rede_vida	Rede Vida
+197	L	V	stz_tv	STZ TV
+198	L	A	tv_life_america	TV Life America
+199	L	A	tv_ufop	TV UFOP
+200	L	A	tve_rs	TVE RS
+201	L	A	tve_bahia	TVE Bahia
+202	L	A	unisul_tv	Unisul TV
+203	L	D	naturetime_br	NatureTime BR
+204	L	A	adb_tv	ADB TV
+205	L	G	angel_tv_portuguese	Angel TV Portuguese
+206	L	G	boas_novas	Boas Novas
+207	L	G	despertar_tv	Despertar TV
+208	L	G	fonte_tv	Fonte TV
+209	L	G	impd_tv_worldwide	IMPD TV Worldwide
+210	L	A	kk_tv	KK TV
+211	L	G	mana_igreja_online	Mana Igreja Online
+212	L	G	novo_tempo	Novo Tempo
+213	L	G	plenitude_tv	Plenitude TV
+214	L	G	rede_gospel	Rede Gospel
+215	L	G	rede_impacto_gospel_tv	Rede Impacto Gospel TV
+216	L	G	rede_seculo_21	Rede Seculo 21
+217	L	G	rit_tv	RIT TV
+218	L	G	tv_cancao_nova	TV Cancao Nova
+219	L	G	tv_evangelizar	TV Evangelizar
+220	L	G	tv_maanaim	TV Maanaim
+221	L	G	tv_mana_1	TV Mana 1
+222	L	G	tv_mana_2	TV Mana 2
+223	L	G	tv_mana_brasil	TV Mana Brasil
+224	L	G	tv_mana_mocambique	TV Mana Mocambique
+225	L	G	tv_pai_eterno	TV Pai Eterno
+226	L	G	tv_terceiro_anjo	TV Terceiro Anjo
+227	L	G	way_tv	Way TV
+228	L	G	tv_aparecida	TV Aparecida
+229	L	M	bis	Bis
+230	L	M	kpoptv_play	KpopTV Play
+231	L	M	lamore_rock_show_webtv	Lamore Rock Show WebTV
+232	L	M	muzangala_tv	Muzangala TV
+233	L	M	on_fm	ON FM
+234	L	M	rfptv	RFPtv
+235	L	M	trace_brazuca_hd	Trace Brazuca HD
+236	L	M	trace_toca	Trace Toca
+237	L	M	trace_urban	Trace Urban
+238	L	V	tv_cidade	TV Cidade
+239	U	M	radio_temas_de_novelas	Rádio Temas de Novelas
+240	L	D	a_e_latin_america_brazil	A&E Latin America Brazil
+241	L	D	amazon_sat	Amazon Sat
+242	L	A	canal_25_jundiai	Canal 25 Jundiai
+243	L	D	canal_do_boi	Canal do Boi
+244	L	V	canaloff	Canal Off
+245	L	V	chroma_tv	Chroma TV
+246	L	V	comedy_central_brasil	Comedy Central Brasil
+247	L	A	conecta_mais_tv	Conecta Mais TV
+248	L	V	elytv	ElyTV
+249	L	V	fish_tv	Fish TV
+250	L	V	gnt	GNT
+251	L	F	l_ke	L!ke
+252	U	V	lifetime_latin_america_brazil	Lifetime Latin America Brazil
+253	L	V	loading	Loading
+254	L	V	multishow	Multishow
+255	L	V	nova_era_tv	Nova Era TV
+256	L	V	petlovers_tv	Petlovers TV
+257	L	A	sic_tv	SIC TV
+258	L	V	tlc_latin_america_brazil	TLC Latin America Brazil
+259	L	V	tlc	TLC
+260	L	A	tv_a_critica	TV A Critica
+261	L	V	tv_cidade_verde_cuiaba	TV Cidade Verde Cuiaba
+262	L	A	tv_clube	TV Clube
+263	L	A	tv_curuca	TV Curuca
+264	L	A	tv_gazeta	TV Gazeta
+265	L	A	tv_guara	TV Guara
+266	L	A	tv_justica	TV Justica
+267	L	A	tv_mega_brejo_hd	TV Mega Brejo HD
+268	L	A	tv_vicosa	TV Vicosa
+269	L	A	tv_vila_real	TV Vila Real
+270	L	A	uma_tv	UMA TV
+271	L	V	woohoo	WooHoo
+272	L	V	com_brasil	COM Brasil
+273	L	V	elemental_channel	Elemental Channel
+274	L	V	rede_spi	REDE SPi
+275	L	V	santa_cecilia_tv	Santa Cecilia TV
+276	L	V	tv_aldeia	TV Aldeia
+277	L	V	tv_alternativa	TV Alternativa
+278	L	V	tv_cajui_web	TV CAJUI WEB
+279	L	V	tv_pet	TV+Pet
+280	L	E	n_sports	nSports
+281	L	E	fuel_tv	Fuel TV
+282	L	A	gp_tv	GPTV
+283	L	E	acelerados	Acelerados
+284	L	E	caze_tv	Caze TV
+285	L	E	caze_tv_2	Caze TV 2
+286	L	E	desimpedidos	Desimpedidos
+287	L	E	x_sports	X Sports
+288	L	F	soplay_movies	Soplay Movies
+289	L	F	soplay_policial	Soplay Policial
+290	L	F	soplay_western	Soplay Western
+291	L	F	bora_filmes	Bora Filmes
+292	L	F	entreten_do	Entreten&Do
+293	L	F	film_arts	FILM & ARTS
+294	L	F	film_action	FILM ACTION
+295	L	F	film_plus	FILM PLUS
+296	L	F	film_family	FILM FAMILY
+297	L	F	film_emotion	FILM EMOTION
+298	L	F	urban_movies	Urban Movies
+299	L	F	urban_retro	Urban Retro
+300	L	I	urban_otaku	Urban Otaku
+301	L	I	urban_kids	Urban Kids
+302	L	V	urban_docs	Urban Docs
+303	L	F	urban_series	Urban Series
+304	L	V	urban_travel	Urban Travel
+305	L	A	hallo_brasil	Hallo Brasil
+306	L	I	hallo_anime	Hallo Anime
+307	L	F	hallo_movies	Hallo Movies
+308	L	F	hallo_classic	Hallo Classic
+309	L	F	hallo_series	Hallo Series
+310	L	F	hallo_dorama	Hallo Dorama
+311	L	V	hallo_doc	Hallo Doc
+312	L	M	hallo_music	Hallo Music
+313	L	F	western_bound	Western Bound
+314	L	I	leo_e_lully	Leo & Lully
+315	L	A	new_brasil	New Brasil
+316	L	D	agro_plus	Agro Plus
+317	L	A	rede_recon	Rede Recon
+318	L	V	vivax	Vivax
+319	L	V	fit_dance	Fit Dance
+320	L	V	travel_plus	Travel Plus
+321	L	D	animal_planet	Animal Planet
+322	L	D	arte_1	Arte 1
+323	L	V	e_brasil	E! Brasil
+324	L	V	hgtv	HGTV
+325	L	V	sabor_e_arte	Sabor & Arte
+326	L	V	terra_viva	Terra Viva
+327	L	V	whe_play	WHE Play
+328	L	N	cgtn	CGTN
+329	L	D	cgtn_documentary	CGTN Documentary
+330	L	V	sesc_tv	SESC TV
+331	L	M	alfamusic_vibe	AlfaMusic Vibe
+332	L	M	alfamusic_heartbreak	AlfaMusic Heartbreak
+333	L	M	alfamusic_pop_brasil	AlfaMusic Pop Brasil
+334	L	M	alfamusic_pop_internacional	AlfaMusic Pop Internacional
+335	L	M	alfamusic_flashback	AlfaMusic Flashback
+336	L	M	alfamusic_forro	AlfaMusic Forró
+337	L	M	alfamusic_mpb	AlfaMusic MPB
+338	L	M	alfamusic_metal	AlfaMusic Metal
+339	L	M	alfamusic_hits_fm	AlfaMusic Hits FM
+340	L	M	alfamusic_barzinho	AlfaMusic Barzinhos
+341	L	M	alfamusic_sertanejo_raiz	AlfaMusic Sertanejo Raiz
+342	L	M	alfamusic_rock_baladas	AlfaMusic Rock Baladas
+343	L	M	alfamusic_top_brasil	AlfaMusic Top Brasil
+344	L	M	alfamusic_infantil	AlfaMusic Infantil
+345	L	M	alfamusic_reggae	AlfaMusic Reggae
+346	L	M	alfamusic_funk	AlfaMusic Funk
+347	L	M	alfamusic_hiphop	AlfaMusic Hip Hop
+348	L	M	alfamusic_party	AlfaMusic Party
+349	L	M	alfamusic_all_teen	AlfaMusic All Teen
+350	L	M	alfamusic_academia	AlfaMusic Academia
+351	L	M	alfamusic_alma_sertaneja	AlfaMusic Alma Sertaneja
+352	L	M	alfamusic_axe	AlfaMusic Axé
+353	L	M	alfamusic_pagode_90	AlfaMusic Pagode 90
+354	L	M	alfamusic_pop_80	AlfaMusic Pop 80
+355	L	M	mtv	MTV
