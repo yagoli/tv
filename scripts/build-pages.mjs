@@ -23,7 +23,10 @@ import {
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const DIST = path.join(ROOT, 'dist');
 const PUBLIC_DIR = path.join(ROOT, 'public');
-const baseUrl = normalizeBaseUrl(process.env.BASE_URL || 'http://127.0.0.1:4173/');
+const baseUrl = normalizeBaseUrl(
+  process.env.BASE_URL ||
+    (process.env.VERCEL_URL ? `https://${process.env.VERCEL_URL}/` : 'http://127.0.0.1:4173/'),
+);
 
 const data = await loadAddonData(ROOT);
 const json = (value) => `${JSON.stringify(value, null, 2)}\n`;
