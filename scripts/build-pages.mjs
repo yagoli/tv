@@ -60,7 +60,7 @@ for (const catalog of definitions) {
 
 for (const channel of data.channels) {
   const meta = buildMetaResponse(data, CONTENT_TYPE, channel.id, baseUrl);
-  const stream = buildStreamResponse(data, CONTENT_TYPE, channel.id);
+  const stream = buildStreamResponse(data, CONTENT_TYPE, channel.id, baseUrl);
   if (!meta || !stream) throw new Error(`Canal sem meta/stream: ${channel.id}`);
   await writeJson(`meta/${CONTENT_TYPE}/${channel.id}.json`, meta);
   await writeJson(`stream/${CONTENT_TYPE}/${channel.id}.json`, stream);

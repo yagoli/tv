@@ -149,6 +149,33 @@ export function describeChannel(data, channel) {
   );
 }
 
+function buildStreams(channel, baseUrl) {
+  const m3u8Path = new URL(channel.m3u8).pathname.replace(/^\//, '');
+  const proxyUrl = new URL(`api/proxy?d=${encodeURIComponent(m3u8Path)}`, baseUrl).href;
+  const label = channel.status === 'live' ? 'Ao Vivo' : 'Ao Vivo · Instável';
+  return [
+    {
+      name: label,
+      title: `${channel.name} · Canal ${channel.num}`,
+      url: channel.m3u8,
+      behaviorHints: {
+        notWebReady: true,
+        proxyHeaders: {
+          request: {
+            Referer: 'https://cdn.miakhalifa.shop/',
+            Origin: 'https://cdn.miakhalifa.shop',
+          },
+        },
+      },
+    },
+    {
+      name: `${label} · Direto`,
+      title: `${channel.name} · Canal ${channel.num}`,
+      url: proxyUrl,
+    },
+  ];
+}
+
 export function buildMetaResponse(data, type, id, baseUrl) {
   if (type !== CONTENT_TYPE) return null;
   const channel = getChannel(data, id);
@@ -173,32 +200,20 @@ export function buildMetaResponse(data, type, id, baseUrl) {
           id: channel.id,
           title: channel.name,
           released: new Date().toISOString(),
-          streams: [
-            {
-              name: channel.status === 'live' ? 'Ao Vivo' : 'Ao Vivo · Instável',
-              title: `${channel.name} · Canal ${channel.num}`,
-              url: channel.m3u8,
-              behaviorHints: {
-                notWebReady: true,
-                proxyHeaders: {
-                  request: {
-                    Referer: 'https://cdn.miakhalifa.shop/',
-                    Origin: 'https://cdn.miakhalifa.shop',
-                  },
-                },
-              },
-            },
-          ],
+          streams: buildStreams(channel, base),
         },
       ],
     },
   };
 }
 
-export function buildStreamResponse(data, type, id) {
+export function buildStreamResponse(data, type, id, baseUrl) {
   if (type !== CONTENT_TYPE) return null;
   const channel = getChannel(data, id);
   if (!channel) return null;
+  const base = normalizeBaseUrl(baseUrl);
+  const m3u8Path = new URL(channel.m3u8).pathname.replace(/^\//, '');
+  const proxyUrl = new URL(`api/proxy?d=${encodeURIComponent(m3u8Path)}`, base).href;
   const stable = channel.status === 'live';
   const statusLabel = stable ? 'Sinal estável' : 'Sinal instável';
   return {
@@ -217,6 +232,12 @@ export function buildStreamResponse(data, type, id) {
             },
           },
         },
+      },
+      {
+        name: stable ? 'Ao Vivo · Direto' : 'Ao Vivo · Instável · Direto',
+        title: `${channel.name} · Canal ${channel.num}\n${channel.group} · ${statusLabel}`,
+        description: `${channel.group} · ${statusLabel} · Teste: ${LAST_TEST_LABEL}`,
+        url: proxyUrl,
       },
     ],
   };
