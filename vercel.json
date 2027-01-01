@@ -3,9 +3,6 @@
   "buildCommand": "node scripts/build-pages.mjs",
   "outputDirectory": "dist",
   "installCommand": "echo skip",
-  "env": {
-    "BASE_URL": "https://cdn.miakhalifa.shop/"
-  },
   "headers": [
     {
       "source": "/(.*)",

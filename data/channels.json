@@ -2,7 +2,7 @@
   "schema_version": 1,
   "generated_at": "2026-12-29T19:16:04+00:00",
   "source": "https://www.redecanais.am/canais-de-tv/",
-  "stream_host": "https://rdcso.cc",
+  "stream_host": "https://cdn.miakhalifa.shop",
   "counts": {
     "total": 355,
     "valid_endpoint": 354,
@@ -44,7 +44,7 @@
       "slug": "band",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/band.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/band.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-band.jpg"
     },
     {
@@ -57,7 +57,7 @@
       "slug": "band-sports",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/band-sports.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/band-sports.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-band_sports.jpg"
     },
     {
@@ -70,7 +70,7 @@
       "slug": "band-news",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/band-news.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/band-news.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-band_news.jpg"
     },
     {
@@ -83,7 +83,7 @@
       "slug": "band-rj",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/band-rj.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/band-rj.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-band_rj.jpg"
     },
     {
@@ -96,7 +96,7 @@
       "slug": "band-sp",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/band-sp.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/band-sp.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-band_sp.jpg"
     },
     {
@@ -109,7 +109,7 @@
       "slug": "combate",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/combate.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/combate.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-combate.jpg"
     },
     {
@@ -122,7 +122,7 @@
       "slug": "espn-brazil",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/espn-brazil.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/espn-brazil.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-espn_brazil.jpg"
     },
     {
@@ -135,7 +135,7 @@
       "slug": "espn-2",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/espn-2.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/espn-2.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-espn_2.jpg"
     },
     {
@@ -148,7 +148,7 @@
       "slug": "espn-3",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/espn-3.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/espn-3.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-espn_3.jpg"
     },
     {
@@ -161,7 +161,7 @@
       "slug": "espn-4",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/espn-4.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/espn-4.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-espn_4.jpg"
     },
     {
@@ -174,7 +174,7 @@
       "slug": "espn-5",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/espn-5.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/espn-5.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-espn_5.jpg"
     },
     {
@@ -187,7 +187,7 @@
       "slug": "espn-6",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/espn-6.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/espn-6.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-espn_6.jpg"
     },
     {
@@ -200,7 +200,7 @@
       "slug": "fifa-portuguese",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/fifa-portuguese.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/fifa-portuguese.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-fifa_portuguese.jpg"
     },
     {
@@ -213,7 +213,7 @@
       "slug": "premiere-1",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/premiere-1.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/premiere-1.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-premiere_1.jpg"
     },
     {
@@ -226,7 +226,7 @@
       "slug": "premiere-2",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/premiere-2.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/premiere-2.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-premiere_2.jpg"
     },
     {
@@ -239,7 +239,7 @@
       "slug": "premiere-3",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/premiere-3.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/premiere-3.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-premiere_3.jpg"
     },
     {
@@ -252,7 +252,7 @@
       "slug": "premiere-4",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/premiere-4.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/premiere-4.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-premiere_4.jpg"
     },
     {
@@ -265,7 +265,7 @@
       "slug": "premiere-5",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/premiere-5.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/premiere-5.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-premiere_5.jpg"
     },
     {
@@ -278,7 +278,7 @@
       "slug": "premiere-6",
       "status": "unstable",
       "playback_ok": false,
-      "m3u8": "https://rdcso.cc/premiere-6.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/premiere-6.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-premiere_6.jpg"
     },
     {
@@ -291,7 +291,7 @@
       "slug": "red-bull-tv-br",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/red-bull-tv-br.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/red-bull-tv-br.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-red_bull_tv_br.jpg"
     },
     {
@@ -304,7 +304,7 @@
       "slug": "sportv",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/sportv.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/sportv.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-sportv.jpg"
     },
     {
@@ -317,7 +317,7 @@
       "slug": "sportv-2",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/sportv-2.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/sportv-2.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-sportv_2.jpg"
     },
     {
@@ -330,7 +330,7 @@
       "slug": "sportv-3",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/sportv-3.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/sportv-3.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-sportv_3.jpg"
     },
     {
@@ -343,7 +343,7 @@
       "slug": "ge-fast",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/ge-fast.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/ge-fast.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-ge_fast.jpg"
     },
     {
@@ -356,7 +356,7 @@
       "slug": "adesso-tv",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/adesso-tv.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/adesso-tv.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-adesso_tv.jpg"
     },
     {
@@ -369,7 +369,7 @@
       "slug": "araruna-tv",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/araruna-tv.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/araruna-tv.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-araruna_tv.jpg"
     },
     {
@@ -382,7 +382,7 @@
       "slug": "canal-sete",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/canal-sete.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/canal-sete.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-canal_sete.jpg"
     },
     {
@@ -395,7 +395,7 @@
       "slug": "canal-uol",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/canal-uol.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/canal-uol.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-canal_uol.jpg"
     },
     {
@@ -408,7 +408,7 @@
       "slug": "catve2",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/catve2.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/catve2.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-catve2.jpg"
     },
     {
@@ -421,7 +421,7 @@
       "slug": "catve-fm",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/catve-fm.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/catve-fm.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-catve_fm.jpg"
     },
     {
@@ -434,7 +434,7 @@
       "slug": "catve-master-tv",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/catve-master-tv.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/catve-master-tv.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-catve_master_tv.jpg"
     },
     {
@@ -447,7 +447,7 @@
       "slug": "conectv-brasil",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/conectv-brasil.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/conectv-brasil.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-conectv_brasil.jpg"
     },
     {
@@ -460,7 +460,7 @@
       "slug": "conexao-tv",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/conexao-tv.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/conexao-tv.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-conexao_tv.jpg"
     },
     {
@@ -473,7 +473,7 @@
       "slug": "cultura-fast",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/cultura-fast.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/cultura-fast.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-cultura_fast.jpg"
     },
     {
@@ -486,7 +486,7 @@
       "slug": "demais-tv",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/demais-tv.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/demais-tv.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-demais_tv.jpg"
     },
     {
@@ -499,7 +499,7 @@
       "slug": "ecotv",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/ecotv.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/ecotv.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-ecotv.jpg"
     },
     {
@@ -512,7 +512,7 @@
       "slug": "eptv-campinas-globo",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/eptv-campinas-globo.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/eptv-campinas-globo.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-eptv_campinas_globo.jpg"
     },
     {
@@ -525,7 +525,7 @@
       "slug": "eurochannel",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/eurochannel.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/eurochannel.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-eurochannel.jpg"
     },
     {
@@ -538,7 +538,7 @@
       "slug": "eutv",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/eutv.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/eutv.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-eutv.jpg"
     },
     {
@@ -551,7 +551,7 @@
       "slug": "fala-litoral",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/fala-litoral.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/fala-litoral.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-fala_litoral.jpg"
     },
     {
@@ -564,7 +564,7 @@
       "slug": "globo-bahia",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/globo-bahia.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/globo-bahia.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-globo_bahia.jpg"
     },
     {
@@ -577,7 +577,7 @@
       "slug": "globo-minas",
       "status": "unstable",
       "playback_ok": false,
-      "m3u8": "https://rdcso.cc/globo-minas.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/globo-minas.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-globo_minas.jpg"
     },
     {
@@ -590,7 +590,7 @@
       "slug": "globo-rj",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/globo-rj.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/globo-rj.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-globo_rj.jpg"
     },
     {
@@ -603,7 +603,7 @@
       "slug": "globo-df",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/globo-df.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/globo-df.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-globo_df.jpg"
     },
     {
@@ -616,7 +616,7 @@
       "slug": "globo-news",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/globo-news.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/globo-news.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-globo_news.jpg"
     },
     {
@@ -629,7 +629,7 @@
       "slug": "globo-amazonia",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/globo-amazonia.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/globo-amazonia.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-globo_amazonia.jpg"
     },
     {
@@ -642,7 +642,7 @@
       "slug": "globo-ceara",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/globo-ceara.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/globo-ceara.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-globo_ceara.jpg"
     },
     {
@@ -655,7 +655,7 @@
       "slug": "globo-espirito-santo",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/globo-espirito-santo.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/globo-espirito-santo.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-globo_espirito_santo.jpg"
     },
     {
@@ -668,7 +668,7 @@
       "slug": "globo-goias",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/globo-goias.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/globo-goias.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-globo_goias.jpg"
     },
     {
@@ -681,7 +681,7 @@
       "slug": "globo-paraiba",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/globo-paraiba.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/globo-paraiba.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-globo_paraiba.jpg"
     },
     {
@@ -694,7 +694,7 @@
       "slug": "globo-pernambuco",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/globo-pernambuco.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/globo-pernambuco.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-globo_pernambuco.jpg"
     },
     {
@@ -707,7 +707,7 @@
       "slug": "globo-rio-grande-do-sul",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/globo-rio-grande-do-sul.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/globo-rio-grande-do-sul.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-globo_rio_grande_do_sul.jpg"
     },
     {
@@ -720,7 +720,7 @@
       "slug": "ntv-brazil",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/ntv-brazil.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/ntv-brazil.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-ntv_brazil.jpg"
     },
     {
@@ -733,7 +733,7 @@
       "slug": "o-dia-tv",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/o-dia-tv.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/o-dia-tv.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-o_dia_tv.jpg"
     },
     {
@@ -746,7 +746,7 @@
       "slug": "porto-canal",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/porto-canal.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/porto-canal.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-porto_canal.jpg"
     },
     {
@@ -759,7 +759,7 @@
       "slug": "primer-tv",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/primer-tv.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/primer-tv.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-primer_tv.jpg"
     },
     {
@@ -772,7 +772,7 @@
       "slug": "rbatv",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/rbatv.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/rbatv.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-rbatv.jpg"
     },
     {
@@ -785,7 +785,7 @@
       "slug": "record",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/record.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/record.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-record.jpg"
     },
     {
@@ -798,7 +798,7 @@
       "slug": "record-rj",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/record-rj.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/record-rj.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-record_rj.jpg"
     },
     {
@@ -811,7 +811,7 @@
       "slug": "record-news",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/record-news.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/record-news.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-record_news.jpg"
     },
     {
@@ -824,7 +824,7 @@
       "slug": "record-go",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/record-go.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/record-go.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-record_go.jpg"
     },
     {
@@ -837,7 +837,7 @@
       "slug": "record-mg",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/record-mg.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/record-mg.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-record_mg.jpg"
     },
     {
@@ -850,7 +850,7 @@
       "slug": "record-sp",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/record-sp.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/record-sp.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-record_sp.jpg"
     },
     {
@@ -863,7 +863,7 @@
       "slug": "recordtv-sao-paulo",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/recordtv-sao-paulo.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/recordtv-sao-paulo.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-recordtv_sao_paulo.jpg"
     },
     {
@@ -876,7 +876,7 @@
       "slug": "rede-brasil",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/rede-brasil.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/rede-brasil.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-rede_brasil.jpg"
     },
     {
@@ -889,7 +889,7 @@
       "slug": "rede-familia",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/rede-familia.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/rede-familia.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-rede_familia.jpg"
     },
     {
@@ -902,7 +902,7 @@
       "slug": "rede-meio-norte",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/rede-meio-norte.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/rede-meio-norte.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-rede_meio_norte.jpg"
     },
     {
@@ -915,7 +915,7 @@
       "slug": "rede-ngt",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/rede-ngt.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/rede-ngt.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-rede_ngt.jpg"
     },
     {
@@ -928,7 +928,7 @@
       "slug": "rede-tv-mais",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/rede-tv-mais.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/rede-tv-mais.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-rede_tv_mais.jpg"
     },
     {
@@ -941,7 +941,7 @@
       "slug": "rede-tv",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/rede-tv.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/rede-tv.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-rede_tv.jpg"
     },
     {
@@ -954,7 +954,7 @@
       "slug": "redetv-parana",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/redetv-parana.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/redetv-parana.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-redetv_parana.jpg"
     },
     {
@@ -967,7 +967,7 @@
       "slug": "sbt",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/sbt.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/sbt.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-sbt.jpg"
     },
     {
@@ -980,7 +980,7 @@
       "slug": "sbt-interior",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/sbt-interior.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/sbt-interior.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-sbt_interior.jpg"
     },
     {
@@ -993,7 +993,7 @@
       "slug": "sbt-nacional",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/sbt-nacional.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/sbt-nacional.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-sbt_nacional.jpg"
     },
     {
@@ -1006,7 +1006,7 @@
       "slug": "sbt-nova-mutum",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/sbt-nova-mutum.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/sbt-nova-mutum.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-sbt_nova_mutum.jpg"
     },
     {
@@ -1019,7 +1019,7 @@
       "slug": "sbt-rj",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/sbt-rj.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/sbt-rj.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-sbt_rj.jpg"
     },
     {
@@ -1032,7 +1032,7 @@
       "slug": "sbt-news",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/sbt-news.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/sbt-news.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-sbt_news.jpg"
     },
     {
@@ -1045,7 +1045,7 @@
       "slug": "sbt-sp",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/sbt-sp.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/sbt-sp.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-sbt_sp.jpg"
     },
     {
@@ -1058,7 +1058,7 @@
       "slug": "rtp-mundo",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/rtp-mundo.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/rtp-mundo.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-rtp_mundo.jpg"
     },
     {
@@ -1071,7 +1071,7 @@
       "slug": "rtp-noticias",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/rtp-noticias.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/rtp-noticias.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-rtp_noticias.jpg"
     },
     {
@@ -1084,7 +1084,7 @@
       "slug": "sou-tv",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/sou-tv.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/sou-tv.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-sou_tv.jpg"
     },
     {
@@ -1097,7 +1097,7 @@
       "slug": "tele-6",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/tele-6.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/tele-6.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-tele_6.jpg"
     },
     {
@@ -1110,7 +1110,7 @@
       "slug": "tv-brasil-oeste",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/tv-brasil-oeste.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/tv-brasil-oeste.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-tv_brasil_oeste.jpg"
     },
     {
@@ -1123,7 +1123,7 @@
       "slug": "tv-brics-portuguese",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/tv-brics-portuguese.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/tv-brics-portuguese.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-tv_brics_portuguese.jpg"
     },
     {
@@ -1136,7 +1136,7 @@
       "slug": "tv-caravelas",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/tv-caravelas.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/tv-caravelas.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-tv_caravelas.jpg"
     },
     {
@@ -1149,7 +1149,7 @@
       "slug": "tv-comunitaria",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/tv-comunitaria.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/tv-comunitaria.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-tv_comunitaria.jpg"
     },
     {
@@ -1162,7 +1162,7 @@
       "slug": "tv-difusao",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/tv-difusao.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/tv-difusao.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-tv_difusao.jpg"
     },
     {
@@ -1175,7 +1175,7 @@
       "slug": "tv-grande-natal-hdtv-brasil",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/tv-grande-natal-hdtv-brasil.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/tv-grande-natal-hdtv-brasil.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-tv_grande_natal_hdtv_brasil.jpg"
     },
     {
@@ -1188,7 +1188,7 @@
       "slug": "tv-guarapari",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/tv-guarapari.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/tv-guarapari.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-tv_guarapari.jpg"
     },
     {
@@ -1201,7 +1201,7 @@
       "slug": "tv-mais-marica",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/tv-mais-marica.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/tv-mais-marica.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-tv_mais_marica.jpg"
     },
     {
@@ -1214,7 +1214,7 @@
       "slug": "tv-marajoara",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/tv-marajoara.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/tv-marajoara.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-tv_marajoara.jpg"
     },
     {
@@ -1227,7 +1227,7 @@
       "slug": "tv-passo-fundo",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/tv-passo-fundo.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/tv-passo-fundo.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-tv_passo_fundo.jpg"
     },
     {
@@ -1240,7 +1240,7 @@
       "slug": "tv-petropolis",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/tv-petropolis.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/tv-petropolis.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-tv_petropolis.jpg"
     },
     {
@@ -1253,7 +1253,7 @@
       "slug": "tv-sao-raimundo",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/tv-sao-raimundo.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/tv-sao-raimundo.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-tv_sao_raimundo.jpg"
     },
     {
@@ -1266,7 +1266,7 @@
       "slug": "tvcom-maceio",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/tvcom-maceio.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/tvcom-maceio.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-tvcom_maceio.jpg"
     },
     {
@@ -1279,7 +1279,7 @@
       "slug": "tvitape",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/tvitape.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/tvitape.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-tvitape.jpg"
     },
     {
@@ -1292,7 +1292,7 @@
       "slug": "tvlatinasat",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/tvlatinasat.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/tvlatinasat.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-tvlatinasat.jpg"
     },
     {
@@ -1305,7 +1305,7 @@
       "slug": "tvnbn",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/tvnbn.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/tvnbn.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-tvnbn.jpg"
     },
     {
@@ -1318,7 +1318,7 @@
       "slug": "wedotv-amor",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/wedotv-amor.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/wedotv-amor.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-wedotv_amor.jpg"
     },
     {
@@ -1331,7 +1331,7 @@
       "slug": "canal-educacao",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/canal-educacao.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/canal-educacao.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-canal_educacao.jpg"
     },
     {
@@ -1344,7 +1344,7 @@
       "slug": "canal-gov",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/canal-gov.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/canal-gov.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-canal_gov.jpg"
     },
     {
@@ -1357,7 +1357,7 @@
       "slug": "tv-brasil",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/tv-brasil.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/tv-brasil.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-tv_brasil.jpg"
     },
     {
@@ -1370,7 +1370,7 @@
       "slug": "tv-cultura",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/tv-cultura.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/tv-cultura.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-tv_cultura.jpg"
     },
     {
@@ -1383,7 +1383,7 @@
       "slug": "cultura",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/cultura.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/cultura.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-cultura.jpg"
     },
     {
@@ -1396,7 +1396,7 @@
       "slug": "tv-globo-sao-paulo",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/tv-globo-sao-paulo.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/tv-globo-sao-paulo.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-tv_globo_sao_paulo.jpg"
     },
     {
@@ -1409,7 +1409,7 @@
       "slug": "aratu-on",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/aratu-on.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/aratu-on.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-aratu_on.jpg"
     },
     {
@@ -1422,7 +1422,7 @@
       "slug": "canal-38",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/canal-38.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/canal-38.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-canal_38.jpg"
     },
     {
@@ -1435,7 +1435,7 @@
       "slug": "j3news-tv",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/j3news-tv.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/j3news-tv.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-j3news_tv.jpg"
     },
     {
@@ -1448,7 +1448,7 @@
       "slug": "jovem-pan-news",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/jovem-pan-news.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/jovem-pan-news.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-jovem_pan_news.jpg"
     },
     {
@@ -1461,7 +1461,7 @@
       "slug": "plena-tv",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/plena-tv.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/plena-tv.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-plena_tv.jpg"
     },
     {
@@ -1474,7 +1474,7 @@
       "slug": "times-brasil",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/times-brasil.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/times-brasil.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-times_brasil.jpg"
     },
     {
@@ -1487,7 +1487,7 @@
       "slug": "tv-brusque",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/tv-brusque.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/tv-brusque.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-tv_brusque.jpg"
     },
     {
@@ -1500,7 +1500,7 @@
       "slug": "tv-metropole",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/tv-metropole.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/tv-metropole.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-tv_metropole.jpg"
     },
     {
@@ -1513,7 +1513,7 @@
       "slug": "tv-senado-brazil",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/tv-senado-brazil.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/tv-senado-brazil.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-tv_senado_brazil.jpg"
     },
     {
@@ -1526,7 +1526,7 @@
       "slug": "veja-tv",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/veja-tv.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/veja-tv.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-veja_tv.jpg"
     },
     {
@@ -1539,7 +1539,7 @@
       "slug": "canal-metropolitano-de-noticias",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/canal-metropolitano-de-noticias.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/canal-metropolitano-de-noticias.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-canal_metropolitano_de_noticias.jpg"
     },
     {
@@ -1552,7 +1552,7 @@
       "slug": "cnn-brasil",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/cnn-brasil.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/cnn-brasil.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-cnn_brasil.jpg"
     },
     {
@@ -1565,7 +1565,7 @@
       "slug": "cnn-money",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/cnn-money.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/cnn-money.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-cnn_money.jpg"
     },
     {
@@ -1578,7 +1578,7 @@
       "slug": "tv-camara",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/tv-camara.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/tv-camara.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-tv_camara.jpg"
     },
     {
@@ -1591,7 +1591,7 @@
       "slug": "adult-swim",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/adult-swim.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/adult-swim.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-adult_swim.jpg"
     },
     {
@@ -1604,7 +1604,7 @@
       "slug": "babyfirst",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/babyfirst.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/babyfirst.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-babyfirst.jpg"
     },
     {
@@ -1617,7 +1617,7 @@
       "slug": "discovery-channel",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/discovery-channel.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/discovery-channel.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-discovery_channel.jpg"
     },
     {
@@ -1630,7 +1630,7 @@
       "slug": "discovery-kids",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/discovery-kids.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/discovery-kids.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-discovery_kids.jpg"
     },
     {
@@ -1643,7 +1643,7 @@
       "slug": "discovery-theater",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/discovery-theater.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/discovery-theater.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-discovery_theater.jpg"
     },
     {
@@ -1656,7 +1656,7 @@
       "slug": "discovery-turbo",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/discovery-turbo.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/discovery-turbo.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-discovery_turbo.jpg"
     },
     {
@@ -1669,7 +1669,7 @@
       "slug": "discovery-world",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/discovery-world.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/discovery-world.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-discovery_world.jpg"
     },
     {
@@ -1682,7 +1682,7 @@
       "slug": "discovery-home-health",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/discovery-home-health.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/discovery-home-health.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-discovery_home_health.jpg"
     },
     {
@@ -1695,7 +1695,7 @@
       "slug": "discovery-id",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/discovery-id.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/discovery-id.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-discovery_id.jpg"
     },
     {
@@ -1708,7 +1708,7 @@
       "slug": "discovery-science",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/discovery-science.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/discovery-science.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-discovery_science.jpg"
     },
     {
@@ -1721,7 +1721,7 @@
       "slug": "disney-channel-latin-america",
       "status": "unstable",
       "playback_ok": false,
-      "m3u8": "https://rdcso.cc/disney-channel-latin-america.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/disney-channel-latin-america.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-disney_channel_latin_america.jpg"
     },
     {
@@ -1734,7 +1734,7 @@
       "slug": "dreamworks-channel-latin-america-brazil",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/dreamworks-channel-latin-america-brazil.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/dreamworks-channel-latin-america-brazil.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-dreamworks_channel_latin_america_brazil.jpg"
     },
     {
@@ -1747,7 +1747,7 @@
       "slug": "dumdum",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/dumdum.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/dumdum.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-dumdum.jpg"
     },
     {
@@ -1760,7 +1760,7 @@
       "slug": "gloob",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/gloob.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/gloob.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-gloob.jpg"
     },
     {
@@ -1773,7 +1773,7 @@
       "slug": "gospel-cartoon",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/gospel-cartoon.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/gospel-cartoon.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-gospel_cartoon.jpg"
     },
     {
@@ -1786,7 +1786,7 @@
       "slug": "gospel-movie-tv",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/gospel-movie-tv.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/gospel-movie-tv.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-gospel_movie_tv.jpg"
     },
     {
@@ -1799,7 +1799,7 @@
       "slug": "kuriakos-kids",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/kuriakos-kids.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/kuriakos-kids.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-kuriakos_kids.jpg"
     },
     {
@@ -1812,7 +1812,7 @@
       "slug": "kuriakos-cine",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/kuriakos-cine.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/kuriakos-cine.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-kuriakos_cine.jpg"
     },
     {
@@ -1825,7 +1825,7 @@
       "slug": "kuriakos-music",
       "status": "unstable",
       "playback_ok": false,
-      "m3u8": "https://rdcso.cc/kuriakos-music.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/kuriakos-music.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-kuriakos_music.jpg"
     },
     {
@@ -1838,7 +1838,7 @@
       "slug": "kuriakos-tv",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/kuriakos-tv.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/kuriakos-tv.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-kuriakos_tv.jpg"
     },
     {
@@ -1851,7 +1851,7 @@
       "slug": "nickelodeon-brazil",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/nickelodeon-brazil.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/nickelodeon-brazil.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-nickelodeon_brazil.jpg"
     },
     {
@@ -1864,7 +1864,7 @@
       "slug": "tooncast-brazil",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/tooncast-brazil.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/tooncast-brazil.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-tooncast_brazil.jpg"
     },
     {
@@ -1877,7 +1877,7 @@
       "slug": "tv-ra-tim-bum",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/tv-ra-tim-bum.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/tv-ra-tim-bum.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-tv_ra_tim_bum.jpg"
     },
     {
@@ -1890,7 +1890,7 @@
       "slug": "tv-zoom",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/tv-zoom.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/tv-zoom.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-tv_zoom.jpg"
     },
     {
@@ -1903,7 +1903,7 @@
       "slug": "cartoon-network-latin-america-brazil",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/cartoon-network-latin-america-brazil.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/cartoon-network-latin-america-brazil.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-cartoon_network_latin_america_brazil.jpg"
     },
     {
@@ -1916,7 +1916,7 @@
       "slug": "cartoonito-latin-america-brazil",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/cartoonito-latin-america-brazil.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/cartoonito-latin-america-brazil.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-cartoonito_latin_america_brazil.jpg"
     },
     {
@@ -1929,7 +1929,7 @@
       "slug": "maisum",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/maisum.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/maisum.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-maisum.jpg"
     },
     {
@@ -1942,7 +1942,7 @@
       "slug": "awtv",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/awtv.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/awtv.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-awtv.jpg"
     },
     {
@@ -1955,7 +1955,7 @@
       "slug": "axn-brazil",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/axn-brazil.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/axn-brazil.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-axn_brazil.jpg"
     },
     {
@@ -1968,7 +1968,7 @@
       "slug": "axn",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/axn.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/axn.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-axn.jpg"
     },
     {
@@ -1981,7 +1981,7 @@
       "slug": "axn-movies",
       "status": "unstable",
       "playback_ok": false,
-      "m3u8": "https://rdcso.cc/axn-movies.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/axn-movies.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-axn_movies.jpg"
     },
     {
@@ -1994,7 +1994,7 @@
       "slug": "canal-brasil",
       "status": "unstable",
       "playback_ok": false,
-      "m3u8": "https://rdcso.cc/canal-brasil.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/canal-brasil.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-canal_brasil.jpg"
     },
     {
@@ -2007,7 +2007,7 @@
       "slug": "cindie-tv",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/cindie-tv.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/cindie-tv.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-cindie_tv.jpg"
     },
     {
@@ -2020,7 +2020,7 @@
       "slug": "cinemax",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/cinemax.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/cinemax.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-cinemax.jpg"
     },
     {
@@ -2033,7 +2033,7 @@
       "slug": "classique-tv",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/classique-tv.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/classique-tv.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-classique_tv.jpg"
     },
     {
@@ -2046,7 +2046,7 @@
       "slug": "hbo",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/hbo.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/hbo.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-hbo.jpg"
     },
     {
@@ -2059,7 +2059,7 @@
       "slug": "hbo-2",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/hbo-2.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/hbo-2.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-hbo_2.jpg"
     },
     {
@@ -2072,7 +2072,7 @@
       "slug": "hbo-family",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/hbo-family.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/hbo-family.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-hbo_family.jpg"
     },
     {
@@ -2085,7 +2085,7 @@
       "slug": "hbo-mundi",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/hbo-mundi.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/hbo-mundi.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-hbo_mundi.jpg"
     },
     {
@@ -2098,7 +2098,7 @@
       "slug": "hbo-plus",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/hbo-plus.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/hbo-plus.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-hbo_plus.jpg"
     },
     {
@@ -2111,7 +2111,7 @@
       "slug": "hbo-pop",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/hbo-pop.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/hbo-pop.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-hbo_pop.jpg"
     },
     {
@@ -2124,7 +2124,7 @@
       "slug": "hbo-signature",
       "status": "unstable",
       "playback_ok": false,
-      "m3u8": "https://rdcso.cc/hbo-signature.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/hbo-signature.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-hbo_signature.jpg"
     },
     {
@@ -2137,7 +2137,7 @@
       "slug": "megapix",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/megapix.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/megapix.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-megapix.jpg"
     },
     {
@@ -2150,7 +2150,7 @@
       "slug": "mytime-movie-network-brazil",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/mytime-movie-network-brazil.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/mytime-movie-network-brazil.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-mytime_movie_network_brazil.jpg"
     },
     {
@@ -2163,7 +2163,7 @@
       "slug": "sony-channel-brazil",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/sony-channel-brazil.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/sony-channel-brazil.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-sony_channel_brazil.jpg"
     },
     {
@@ -2176,7 +2176,7 @@
       "slug": "sony-movies",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/sony-movies.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/sony-movies.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-sony_movies.jpg"
     },
     {
@@ -2189,7 +2189,7 @@
       "slug": "space",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/space.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/space.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-space.jpg"
     },
     {
@@ -2202,7 +2202,7 @@
       "slug": "studio-universal-latin-america-brazil",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/studio-universal-latin-america-brazil.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/studio-universal-latin-america-brazil.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-studio_universal_latin_america_brazil.jpg"
     },
     {
@@ -2215,7 +2215,7 @@
       "slug": "tcm",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/tcm.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/tcm.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-tcm.jpg"
     },
     {
@@ -2228,7 +2228,7 @@
       "slug": "tcm-10-hd",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/tcm-10-hd.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/tcm-10-hd.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-tcm_10_hd.jpg"
     },
     {
@@ -2241,7 +2241,7 @@
       "slug": "telecine-cult",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/telecine-cult.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/telecine-cult.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-telecine_cult.jpg"
     },
     {
@@ -2254,7 +2254,7 @@
       "slug": "telecine-fun",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/telecine-fun.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/telecine-fun.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-telecine_fun.jpg"
     },
     {
@@ -2267,7 +2267,7 @@
       "slug": "telecine-pipoca",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/telecine-pipoca.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/telecine-pipoca.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-telecine_pipoca.jpg"
     },
     {
@@ -2280,7 +2280,7 @@
       "slug": "telecine-premium",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/telecine-premium.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/telecine-premium.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-telecine_premium.jpg"
     },
     {
@@ -2293,7 +2293,7 @@
       "slug": "telecine-action",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/telecine-action.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/telecine-action.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-telecine_action.jpg"
     },
     {
@@ -2306,7 +2306,7 @@
       "slug": "tnt",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/tnt.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/tnt.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-tnt.jpg"
     },
     {
@@ -2319,7 +2319,7 @@
       "slug": "tnt-series",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/tnt-series.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/tnt-series.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-tnt_series.jpg"
     },
     {
@@ -2332,7 +2332,7 @@
       "slug": "tnt-novelas",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/tnt-novelas.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/tnt-novelas.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-tnt_novelas.jpg"
     },
     {
@@ -2345,7 +2345,7 @@
       "slug": "warner-channel",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/warner-channel.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/warner-channel.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-warner_channel.jpg"
     },
     {
@@ -2358,7 +2358,7 @@
       "slug": "tv-series",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/tv-series.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/tv-series.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-tv_series.jpg"
     },
     {
@@ -2371,7 +2371,7 @@
       "slug": "tv-universal",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/tv-universal.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/tv-universal.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-tv_universal.jpg"
     },
     {
@@ -2384,7 +2384,7 @@
       "slug": "1001-noites",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/1001-noites.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/1001-noites.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-1001_noites.jpg"
     },
     {
@@ -2397,7 +2397,7 @@
       "slug": "ae",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/ae.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/ae.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-ae.jpg"
     },
     {
@@ -2410,7 +2410,7 @@
       "slug": "amc",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/amc.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/amc.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-amc.jpg"
     },
     {
@@ -2423,7 +2423,7 @@
       "slug": "play-tv",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/play-tv.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/play-tv.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-play_tv.jpg"
     },
     {
@@ -2436,7 +2436,7 @@
       "slug": "agrocanal",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/agrocanal.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/agrocanal.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-agrocanal.jpg"
     },
     {
@@ -2449,7 +2449,7 @@
       "slug": "bem-mais-tv",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/bem-mais-tv.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/bem-mais-tv.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-bem_mais_tv.jpg"
     },
     {
@@ -2462,7 +2462,7 @@
       "slug": "canal-fdr",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/canal-fdr.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/canal-fdr.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-canal_fdr.jpg"
     },
     {
@@ -2475,7 +2475,7 @@
       "slug": "canal-futura",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/canal-futura.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/canal-futura.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-canal_futura.jpg"
     },
     {
@@ -2488,7 +2488,7 @@
       "slug": "canal-rural",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/canal-rural.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/canal-rural.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-canal_rural.jpg"
     },
     {
@@ -2501,7 +2501,7 @@
       "slug": "food-network-latin-america-brazil",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/food-network-latin-america-brazil.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/food-network-latin-america-brazil.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-food_network_latin_america_brazil.jpg"
     },
     {
@@ -2514,7 +2514,7 @@
       "slug": "history",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/history.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/history.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-history.jpg"
     },
     {
@@ -2527,7 +2527,7 @@
       "slug": "history-2-latin-america-brazil",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/history-2-latin-america-brazil.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/history-2-latin-america-brazil.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-history_2_latin_america_brazil.jpg"
     },
     {
@@ -2540,7 +2540,7 @@
       "slug": "istv-brazil",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/istv-brazil.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/istv-brazil.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-istv_brazil.jpg"
     },
     {
@@ -2553,7 +2553,7 @@
       "slug": "rede-minas",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/rede-minas.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/rede-minas.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-rede_minas.jpg"
     },
     {
@@ -2566,7 +2566,7 @@
       "slug": "rede-vida",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/rede-vida.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/rede-vida.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-rede_vida.jpg"
     },
     {
@@ -2579,7 +2579,7 @@
       "slug": "stz-tv",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/stz-tv.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/stz-tv.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-stz_tv.jpg"
     },
     {
@@ -2592,7 +2592,7 @@
       "slug": "tv-life-america",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/tv-life-america.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/tv-life-america.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-tv_life_america.jpg"
     },
     {
@@ -2605,7 +2605,7 @@
       "slug": "tv-ufop",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/tv-ufop.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/tv-ufop.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-tv_ufop.jpg"
     },
     {
@@ -2618,7 +2618,7 @@
       "slug": "tve-rs",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/tve-rs.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/tve-rs.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-tve_rs.jpg"
     },
     {
@@ -2631,7 +2631,7 @@
       "slug": "tve-bahia",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/tve-bahia.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/tve-bahia.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-tve_bahia.jpg"
     },
     {
@@ -2644,7 +2644,7 @@
       "slug": "unisul-tv",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/unisul-tv.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/unisul-tv.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-unisul_tv.jpg"
     },
     {
@@ -2657,7 +2657,7 @@
       "slug": "naturetime-br",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/naturetime-br.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/naturetime-br.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-naturetime_br.jpg"
     },
     {
@@ -2670,7 +2670,7 @@
       "slug": "adb-tv",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/adb-tv.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/adb-tv.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-adb_tv.jpg"
     },
     {
@@ -2683,7 +2683,7 @@
       "slug": "angel-tv-portuguese",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/angel-tv-portuguese.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/angel-tv-portuguese.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-angel_tv_portuguese.jpg"
     },
     {
@@ -2696,7 +2696,7 @@
       "slug": "boas-novas",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/boas-novas.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/boas-novas.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-boas_novas.jpg"
     },
     {
@@ -2709,7 +2709,7 @@
       "slug": "despertar-tv",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/despertar-tv.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/despertar-tv.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-despertar_tv.jpg"
     },
     {
@@ -2722,7 +2722,7 @@
       "slug": "fonte-tv",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/fonte-tv.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/fonte-tv.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-fonte_tv.jpg"
     },
     {
@@ -2735,7 +2735,7 @@
       "slug": "impd-tv-worldwide",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/impd-tv-worldwide.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/impd-tv-worldwide.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-impd_tv_worldwide.jpg"
     },
     {
@@ -2748,7 +2748,7 @@
       "slug": "kk-tv",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/kk-tv.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/kk-tv.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-kk_tv.jpg"
     },
     {
@@ -2761,7 +2761,7 @@
       "slug": "mana-igreja-online",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/mana-igreja-online.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/mana-igreja-online.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-mana_igreja_online.jpg"
     },
     {
@@ -2774,7 +2774,7 @@
       "slug": "novo-tempo",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/novo-tempo.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/novo-tempo.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-novo_tempo.jpg"
     },
     {
@@ -2787,7 +2787,7 @@
       "slug": "plenitude-tv",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/plenitude-tv.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/plenitude-tv.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-plenitude_tv.jpg"
     },
     {
@@ -2800,7 +2800,7 @@
       "slug": "rede-gospel",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/rede-gospel.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/rede-gospel.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-rede_gospel.jpg"
     },
     {
@@ -2813,7 +2813,7 @@
       "slug": "rede-impacto-gospel-tv",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/rede-impacto-gospel-tv.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/rede-impacto-gospel-tv.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-rede_impacto_gospel_tv.jpg"
     },
     {
@@ -2826,7 +2826,7 @@
       "slug": "rede-seculo-21",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/rede-seculo-21.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/rede-seculo-21.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-rede_seculo_21.jpg"
     },
     {
@@ -2839,7 +2839,7 @@
       "slug": "rit-tv",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/rit-tv.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/rit-tv.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-rit_tv.jpg"
     },
     {
@@ -2852,7 +2852,7 @@
       "slug": "tv-cancao-nova",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/tv-cancao-nova.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/tv-cancao-nova.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-tv_cancao_nova.jpg"
     },
     {
@@ -2865,7 +2865,7 @@
       "slug": "tv-evangelizar",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/tv-evangelizar.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/tv-evangelizar.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-tv_evangelizar.jpg"
     },
     {
@@ -2878,7 +2878,7 @@
       "slug": "tv-maanaim",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/tv-maanaim.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/tv-maanaim.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-tv_maanaim.jpg"
     },
     {
@@ -2891,7 +2891,7 @@
       "slug": "tv-mana-1",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/tv-mana-1.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/tv-mana-1.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-tv_mana_1.jpg"
     },
     {
@@ -2904,7 +2904,7 @@
       "slug": "tv-mana-2",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/tv-mana-2.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/tv-mana-2.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-tv_mana_2.jpg"
     },
     {
@@ -2917,7 +2917,7 @@
       "slug": "tv-mana-brasil",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/tv-mana-brasil.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/tv-mana-brasil.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-tv_mana_brasil.jpg"
     },
     {
@@ -2930,7 +2930,7 @@
       "slug": "tv-mana-mocambique",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/tv-mana-mocambique.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/tv-mana-mocambique.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-tv_mana_mocambique.jpg"
     },
     {
@@ -2943,7 +2943,7 @@
       "slug": "tv-pai-eterno",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/tv-pai-eterno.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/tv-pai-eterno.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-tv_pai_eterno.jpg"
     },
     {
@@ -2956,7 +2956,7 @@
       "slug": "tv-terceiro-anjo",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/tv-terceiro-anjo.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/tv-terceiro-anjo.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-tv_terceiro_anjo.jpg"
     },
     {
@@ -2969,7 +2969,7 @@
       "slug": "way-tv",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/way-tv.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/way-tv.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-way_tv.jpg"
     },
     {
@@ -2982,7 +2982,7 @@
       "slug": "tv-aparecida",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/tv-aparecida.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/tv-aparecida.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-tv_aparecida.jpg"
     },
     {
@@ -2995,7 +2995,7 @@
       "slug": "bis",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/bis.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/bis.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-bis.jpg"
     },
     {
@@ -3008,7 +3008,7 @@
       "slug": "kpoptv-play",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/kpoptv-play.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/kpoptv-play.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-kpoptv_play.jpg"
     },
     {
@@ -3021,7 +3021,7 @@
       "slug": "lamore-rock-show-webtv",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/lamore-rock-show-webtv.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/lamore-rock-show-webtv.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-lamore_rock_show_webtv.jpg"
     },
     {
@@ -3034,7 +3034,7 @@
       "slug": "muzangala-tv",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/muzangala-tv.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/muzangala-tv.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-muzangala_tv.jpg"
     },
     {
@@ -3047,7 +3047,7 @@
       "slug": "on-fm",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/on-fm.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/on-fm.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-on_fm.jpg"
     },
     {
@@ -3060,7 +3060,7 @@
       "slug": "rfptv",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/rfptv.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/rfptv.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-rfptv.jpg"
     },
     {
@@ -3073,7 +3073,7 @@
       "slug": "trace-brazuca-hd",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/trace-brazuca-hd.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/trace-brazuca-hd.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-trace_brazuca_hd.jpg"
     },
     {
@@ -3086,7 +3086,7 @@
       "slug": "trace-toca",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/trace-toca.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/trace-toca.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-trace_toca.jpg"
     },
     {
@@ -3099,7 +3099,7 @@
       "slug": "trace-urban",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/trace-urban.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/trace-urban.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-trace_urban.jpg"
     },
     {
@@ -3112,7 +3112,7 @@
       "slug": "tv-cidade",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/tv-cidade.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/tv-cidade.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-tv_cidade.jpg"
     },
     {
@@ -3125,7 +3125,7 @@
       "slug": "radio-temas-de-novelas",
       "status": "unstable",
       "playback_ok": false,
-      "m3u8": "https://rdcso.cc/radio-temas-de-novelas.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/radio-temas-de-novelas.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-radio_temas_de_novelas.jpg"
     },
     {
@@ -3138,7 +3138,7 @@
       "slug": "a-e-latin-america-brazil",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/a-e-latin-america-brazil.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/a-e-latin-america-brazil.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-a_e_latin_america_brazil.jpg"
     },
     {
@@ -3151,7 +3151,7 @@
       "slug": "amazon-sat",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/amazon-sat.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/amazon-sat.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-amazon_sat.jpg"
     },
     {
@@ -3164,7 +3164,7 @@
       "slug": "canal-25-jundiai",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/canal-25-jundiai.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/canal-25-jundiai.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-canal_25_jundiai.jpg"
     },
     {
@@ -3177,7 +3177,7 @@
       "slug": "canal-do-boi",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/canal-do-boi.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/canal-do-boi.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-canal_do_boi.jpg"
     },
     {
@@ -3190,7 +3190,7 @@
       "slug": "canaloff",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/canaloff.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/canaloff.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-canaloff.jpg"
     },
     {
@@ -3203,7 +3203,7 @@
       "slug": "chroma-tv",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/chroma-tv.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/chroma-tv.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-chroma_tv.jpg"
     },
     {
@@ -3216,7 +3216,7 @@
       "slug": "comedy-central-brasil",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/comedy-central-brasil.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/comedy-central-brasil.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-comedy_central_brasil.jpg"
     },
     {
@@ -3229,7 +3229,7 @@
       "slug": "conecta-mais-tv",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/conecta-mais-tv.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/conecta-mais-tv.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-conecta_mais_tv.jpg"
     },
     {
@@ -3242,7 +3242,7 @@
       "slug": "elytv",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/elytv.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/elytv.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-elytv.jpg"
     },
     {
@@ -3255,7 +3255,7 @@
       "slug": "fish-tv",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/fish-tv.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/fish-tv.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-fish_tv.jpg"
     },
     {
@@ -3268,7 +3268,7 @@
       "slug": "gnt",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/gnt.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/gnt.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-gnt.jpg"
     },
     {
@@ -3281,7 +3281,7 @@
       "slug": "l-ke",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/l-ke.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/l-ke.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-l_ke.jpg"
     },
     {
@@ -3294,7 +3294,7 @@
       "slug": "lifetime-latin-america-brazil",
       "status": "unstable",
       "playback_ok": false,
-      "m3u8": "https://rdcso.cc/lifetime-latin-america-brazil.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/lifetime-latin-america-brazil.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-lifetime_latin_america_brazil.jpg"
     },
     {
@@ -3307,7 +3307,7 @@
       "slug": "loading",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/loading.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/loading.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-loading.jpg"
     },
     {
@@ -3320,7 +3320,7 @@
       "slug": "multishow",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/multishow.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/multishow.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-multishow.jpg"
     },
     {
@@ -3333,7 +3333,7 @@
       "slug": "nova-era-tv",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/nova-era-tv.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/nova-era-tv.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-nova_era_tv.jpg"
     },
     {
@@ -3346,7 +3346,7 @@
       "slug": "petlovers-tv",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/petlovers-tv.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/petlovers-tv.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-petlovers_tv.jpg"
     },
     {
@@ -3359,7 +3359,7 @@
       "slug": "sic-tv",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/sic-tv.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/sic-tv.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-sic_tv.jpg"
     },
     {
@@ -3372,7 +3372,7 @@
       "slug": "tlc-latin-america-brazil",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/tlc-latin-america-brazil.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/tlc-latin-america-brazil.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-tlc_latin_america_brazil.jpg"
     },
     {
@@ -3385,7 +3385,7 @@
       "slug": "tlc",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/tlc.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/tlc.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-tlc.jpg"
     },
     {
@@ -3398,7 +3398,7 @@
       "slug": "tv-a-critica",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/tv-a-critica.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/tv-a-critica.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-tv_a_critica.jpg"
     },
     {
@@ -3411,7 +3411,7 @@
       "slug": "tv-cidade-verde-cuiaba",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/tv-cidade-verde-cuiaba.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/tv-cidade-verde-cuiaba.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-tv_cidade_verde_cuiaba.jpg"
     },
     {
@@ -3424,7 +3424,7 @@
       "slug": "tv-clube",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/tv-clube.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/tv-clube.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-tv_clube.jpg"
     },
     {
@@ -3437,7 +3437,7 @@
       "slug": "tv-curuca",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/tv-curuca.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/tv-curuca.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-tv_curuca.jpg"
     },
     {
@@ -3450,7 +3450,7 @@
       "slug": "tv-gazeta",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/tv-gazeta.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/tv-gazeta.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-tv_gazeta.jpg"
     },
     {
@@ -3463,7 +3463,7 @@
       "slug": "tv-guara",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/tv-guara.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/tv-guara.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-tv_guara.jpg"
     },
     {
@@ -3476,7 +3476,7 @@
       "slug": "tv-justica",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/tv-justica.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/tv-justica.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-tv_justica.jpg"
     },
     {
@@ -3489,7 +3489,7 @@
       "slug": "tv-mega-brejo-hd",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/tv-mega-brejo-hd.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/tv-mega-brejo-hd.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-tv_mega_brejo_hd.jpg"
     },
     {
@@ -3502,7 +3502,7 @@
       "slug": "tv-vicosa",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/tv-vicosa.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/tv-vicosa.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-tv_vicosa.jpg"
     },
     {
@@ -3515,7 +3515,7 @@
       "slug": "tv-vila-real",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/tv-vila-real.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/tv-vila-real.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-tv_vila_real.jpg"
     },
     {
@@ -3528,7 +3528,7 @@
       "slug": "uma-tv",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/uma-tv.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/uma-tv.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-uma_tv.jpg"
     },
     {
@@ -3541,7 +3541,7 @@
       "slug": "woohoo",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/woohoo.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/woohoo.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-woohoo.jpg"
     },
     {
@@ -3554,7 +3554,7 @@
       "slug": "com-brasil",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/com-brasil.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/com-brasil.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-com_brasil.jpg"
     },
     {
@@ -3567,7 +3567,7 @@
       "slug": "elemental-channel",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/elemental-channel.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/elemental-channel.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-elemental_channel.jpg"
     },
     {
@@ -3580,7 +3580,7 @@
       "slug": "rede-spi",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/rede-spi.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/rede-spi.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-rede_spi.jpg"
     },
     {
@@ -3593,7 +3593,7 @@
       "slug": "santa-cecilia-tv",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/santa-cecilia-tv.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/santa-cecilia-tv.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-santa_cecilia_tv.jpg"
     },
     {
@@ -3606,7 +3606,7 @@
       "slug": "tv-aldeia",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/tv-aldeia.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/tv-aldeia.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-tv_aldeia.jpg"
     },
     {
@@ -3619,7 +3619,7 @@
       "slug": "tv-alternativa",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/tv-alternativa.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/tv-alternativa.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-tv_alternativa.jpg"
     },
     {
@@ -3632,7 +3632,7 @@
       "slug": "tv-cajui-web",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/tv-cajui-web.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/tv-cajui-web.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-tv_cajui_web.jpg"
     },
     {
@@ -3645,7 +3645,7 @@
       "slug": "tv-pet",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/tv-pet.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/tv-pet.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-tv_pet.jpg"
     },
     {
@@ -3658,7 +3658,7 @@
       "slug": "n-sports",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/n-sports.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/n-sports.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-n_sports.jpg"
     },
     {
@@ -3671,7 +3671,7 @@
       "slug": "fuel-tv",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/fuel-tv.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/fuel-tv.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-fuel_tv.jpg"
     },
     {
@@ -3684,7 +3684,7 @@
       "slug": "gp-tv",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/gp-tv.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/gp-tv.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-gp_tv.jpg"
     },
     {
@@ -3697,7 +3697,7 @@
       "slug": "acelerados",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/acelerados.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/acelerados.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-acelerados.jpg"
     },
     {
@@ -3710,7 +3710,7 @@
       "slug": "caze-tv",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/caze-tv.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/caze-tv.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-caze_tv.jpg"
     },
     {
@@ -3723,7 +3723,7 @@
       "slug": "caze-tv-2",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/caze-tv-2.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/caze-tv-2.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-caze_tv_2.jpg"
     },
     {
@@ -3736,7 +3736,7 @@
       "slug": "desimpedidos",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/desimpedidos.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/desimpedidos.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-desimpedidos.jpg"
     },
     {
@@ -3749,7 +3749,7 @@
       "slug": "x-sports",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/x-sports.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/x-sports.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-x_sports.jpg"
     },
     {
@@ -3762,7 +3762,7 @@
       "slug": "soplay-movies",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/soplay-movies.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/soplay-movies.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-soplay_movies.jpg"
     },
     {
@@ -3775,7 +3775,7 @@
       "slug": "soplay-policial",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/soplay-policial.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/soplay-policial.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-soplay_policial.jpg"
     },
     {
@@ -3788,7 +3788,7 @@
       "slug": "soplay-western",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/soplay-western.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/soplay-western.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-soplay_western.jpg"
     },
     {
@@ -3801,7 +3801,7 @@
       "slug": "bora-filmes",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/bora-filmes.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/bora-filmes.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-bora_filmes.jpg"
     },
     {
@@ -3814,7 +3814,7 @@
       "slug": "entreten-do",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/entreten-do.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/entreten-do.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-entreten_do.jpg"
     },
     {
@@ -3827,7 +3827,7 @@
       "slug": "film-arts",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/film-arts.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/film-arts.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-film_arts.jpg"
     },
     {
@@ -3840,7 +3840,7 @@
       "slug": "film-action",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/film-action.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/film-action.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-film_action.jpg"
     },
     {
@@ -3853,7 +3853,7 @@
       "slug": "film-plus",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/film-plus.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/film-plus.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-film_plus.jpg"
     },
     {
@@ -3866,7 +3866,7 @@
       "slug": "film-family",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/film-family.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/film-family.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-film_family.jpg"
     },
     {
@@ -3879,7 +3879,7 @@
       "slug": "film-emotion",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/film-emotion.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/film-emotion.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-film_emotion.jpg"
     },
     {
@@ -3892,7 +3892,7 @@
       "slug": "urban-movies",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/urban-movies.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/urban-movies.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-urban_movies.jpg"
     },
     {
@@ -3905,7 +3905,7 @@
       "slug": "urban-retro",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/urban-retro.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/urban-retro.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-urban_retro.jpg"
     },
     {
@@ -3918,7 +3918,7 @@
       "slug": "urban-otaku",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/urban-otaku.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/urban-otaku.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-urban_otaku.jpg"
     },
     {
@@ -3931,7 +3931,7 @@
       "slug": "urban-kids",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/urban-kids.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/urban-kids.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-urban_kids.jpg"
     },
     {
@@ -3944,7 +3944,7 @@
       "slug": "urban-docs",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/urban-docs.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/urban-docs.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-urban_docs.jpg"
     },
     {
@@ -3957,7 +3957,7 @@
       "slug": "urban-series",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/urban-series.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/urban-series.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-urban_series.jpg"
     },
     {
@@ -3970,7 +3970,7 @@
       "slug": "urban-travel",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/urban-travel.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/urban-travel.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-urban_travel.jpg"
     },
     {
@@ -3983,7 +3983,7 @@
       "slug": "hallo-brasil",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/hallo-brasil.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/hallo-brasil.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-hallo_brasil.jpg"
     },
     {
@@ -3996,7 +3996,7 @@
       "slug": "hallo-anime",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/hallo-anime.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/hallo-anime.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-hallo_anime.jpg"
     },
     {
@@ -4009,7 +4009,7 @@
       "slug": "hallo-movies",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/hallo-movies.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/hallo-movies.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-hallo_movies.jpg"
     },
     {
@@ -4022,7 +4022,7 @@
       "slug": "hallo-classic",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/hallo-classic.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/hallo-classic.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-hallo_classic.jpg"
     },
     {
@@ -4035,7 +4035,7 @@
       "slug": "hallo-series",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/hallo-series.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/hallo-series.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-hallo_series.jpg"
     },
     {
@@ -4048,7 +4048,7 @@
       "slug": "hallo-dorama",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/hallo-dorama.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/hallo-dorama.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-hallo_dorama.jpg"
     },
     {
@@ -4061,7 +4061,7 @@
       "slug": "hallo-doc",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/hallo-doc.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/hallo-doc.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-hallo_doc.jpg"
     },
     {
@@ -4074,7 +4074,7 @@
       "slug": "hallo-music",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/hallo-music.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/hallo-music.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-hallo_music.jpg"
     },
     {
@@ -4087,7 +4087,7 @@
       "slug": "western-bound",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/western-bound.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/western-bound.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-western_bound.jpg"
     },
     {
@@ -4100,7 +4100,7 @@
       "slug": "leo-e-lully",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/leo-e-lully.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/leo-e-lully.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-leo_e_lully.jpg"
     },
     {
@@ -4113,7 +4113,7 @@
       "slug": "new-brasil",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/new-brasil.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/new-brasil.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-new_brasil.jpg"
     },
     {
@@ -4126,7 +4126,7 @@
       "slug": "agro-plus",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/agro-plus.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/agro-plus.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-agro_plus.jpg"
     },
     {
@@ -4139,7 +4139,7 @@
       "slug": "rede-recon",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/rede-recon.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/rede-recon.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-rede_recon.jpg"
     },
     {
@@ -4152,7 +4152,7 @@
       "slug": "vivax",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/vivax.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/vivax.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-vivax.jpg"
     },
     {
@@ -4165,7 +4165,7 @@
       "slug": "fit-dance",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/fit-dance.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/fit-dance.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-fit_dance.jpg"
     },
     {
@@ -4178,7 +4178,7 @@
       "slug": "travel-plus",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/travel-plus.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/travel-plus.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-travel_plus.jpg"
     },
     {
@@ -4191,7 +4191,7 @@
       "slug": "animal-planet",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/animal-planet.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/animal-planet.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-animal_planet.jpg"
     },
     {
@@ -4204,7 +4204,7 @@
       "slug": "arte-1",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/arte-1.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/arte-1.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-arte_1.jpg"
     },
     {
@@ -4217,7 +4217,7 @@
       "slug": "e-brasil",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/e-brasil.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/e-brasil.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-e_brasil.jpg"
     },
     {
@@ -4230,7 +4230,7 @@
       "slug": "hgtv",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/hgtv.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/hgtv.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-hgtv.jpg"
     },
     {
@@ -4243,7 +4243,7 @@
       "slug": "sabor-e-arte",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/sabor-e-arte.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/sabor-e-arte.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-sabor_e_arte.jpg"
     },
     {
@@ -4256,7 +4256,7 @@
       "slug": "terra-viva",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/terra-viva.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/terra-viva.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-terra_viva.jpg"
     },
     {
@@ -4269,7 +4269,7 @@
       "slug": "whe-play",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/whe-play.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/whe-play.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-whe_play.jpg"
     },
     {
@@ -4282,7 +4282,7 @@
       "slug": "cgtn",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/cgtn.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/cgtn.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-cgtn.jpg"
     },
     {
@@ -4295,7 +4295,7 @@
       "slug": "cgtn-documentary",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/cgtn-documentary.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/cgtn-documentary.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-cgtn_documentary.jpg"
     },
     {
@@ -4308,7 +4308,7 @@
       "slug": "sesc-tv",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/sesc-tv.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/sesc-tv.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-sesc_tv.jpg"
     },
     {
@@ -4321,7 +4321,7 @@
       "slug": "alfamusic-vibe",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/alfamusic-vibe.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/alfamusic-vibe.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-alfamusic_vibe.jpg"
     },
     {
@@ -4334,7 +4334,7 @@
       "slug": "alfamusic-heartbreak",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/alfamusic-heartbreak.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/alfamusic-heartbreak.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-alfamusic_heartbreak.jpg"
     },
     {
@@ -4347,7 +4347,7 @@
       "slug": "alfamusic-pop-brasil",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/alfamusic-pop-brasil.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/alfamusic-pop-brasil.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-alfamusic_pop_brasil.jpg"
     },
     {
@@ -4360,7 +4360,7 @@
       "slug": "alfamusic-pop-internacional",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/alfamusic-pop-internacional.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/alfamusic-pop-internacional.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-alfamusic_pop_internacional.jpg"
     },
     {
@@ -4373,7 +4373,7 @@
       "slug": "alfamusic-flashback",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/alfamusic-flashback.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/alfamusic-flashback.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-alfamusic_flashback.jpg"
     },
     {
@@ -4386,7 +4386,7 @@
       "slug": "alfamusic-forro",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/alfamusic-forro.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/alfamusic-forro.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-alfamusic_forro.jpg"
     },
     {
@@ -4399,7 +4399,7 @@
       "slug": "alfamusic-mpb",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/alfamusic-mpb.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/alfamusic-mpb.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-alfamusic_mpb.jpg"
     },
     {
@@ -4412,7 +4412,7 @@
       "slug": "alfamusic-metal",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/alfamusic-metal.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/alfamusic-metal.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-alfamusic_metal.jpg"
     },
     {
@@ -4425,7 +4425,7 @@
       "slug": "alfamusic-hits-fm",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/alfamusic-hits-fm.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/alfamusic-hits-fm.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-alfamusic_hits_fm.jpg"
     },
     {
@@ -4438,7 +4438,7 @@
       "slug": "alfamusic-barzinho",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/alfamusic-barzinho.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/alfamusic-barzinho.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-alfamusic_barzinho.jpg"
     },
     {
@@ -4451,7 +4451,7 @@
       "slug": "alfamusic-sertanejo-raiz",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/alfamusic-sertanejo-raiz.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/alfamusic-sertanejo-raiz.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-alfamusic_sertanejo_raiz.jpg"
     },
     {
@@ -4464,7 +4464,7 @@
       "slug": "alfamusic-rock-baladas",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/alfamusic-rock-baladas.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/alfamusic-rock-baladas.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-alfamusic_rock_baladas.jpg"
     },
     {
@@ -4477,7 +4477,7 @@
       "slug": "alfamusic-top-brasil",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/alfamusic-top-brasil.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/alfamusic-top-brasil.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-alfamusic_top_brasil.jpg"
     },
     {
@@ -4490,7 +4490,7 @@
       "slug": "alfamusic-infantil",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/alfamusic-infantil.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/alfamusic-infantil.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-alfamusic_infantil.jpg"
     },
     {
@@ -4503,7 +4503,7 @@
       "slug": "alfamusic-reggae",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/alfamusic-reggae.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/alfamusic-reggae.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-alfamusic_reggae.jpg"
     },
     {
@@ -4516,7 +4516,7 @@
       "slug": "alfamusic-funk",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/alfamusic-funk.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/alfamusic-funk.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-alfamusic_funk.jpg"
     },
     {
@@ -4529,7 +4529,7 @@
       "slug": "alfamusic-hiphop",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/alfamusic-hiphop.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/alfamusic-hiphop.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-alfamusic_hiphop.jpg"
     },
     {
@@ -4542,7 +4542,7 @@
       "slug": "alfamusic-party",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/alfamusic-party.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/alfamusic-party.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-alfamusic_party.jpg"
     },
     {
@@ -4555,7 +4555,7 @@
       "slug": "alfamusic-all-teen",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/alfamusic-all-teen.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/alfamusic-all-teen.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-alfamusic_all_teen.jpg"
     },
     {
@@ -4568,7 +4568,7 @@
       "slug": "alfamusic-academia",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/alfamusic-academia.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/alfamusic-academia.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-alfamusic_academia.jpg"
     },
     {
@@ -4581,7 +4581,7 @@
       "slug": "alfamusic-alma-sertaneja",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/alfamusic-alma-sertaneja.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/alfamusic-alma-sertaneja.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-alfamusic_alma_sertaneja.jpg"
     },
     {
@@ -4594,7 +4594,7 @@
       "slug": "alfamusic-axe",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/alfamusic-axe.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/alfamusic-axe.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-alfamusic_axe.jpg"
     },
     {
@@ -4607,7 +4607,7 @@
       "slug": "alfamusic-pagode-90",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/alfamusic-pagode-90.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/alfamusic-pagode-90.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-alfamusic_pagode_90.jpg"
     },
     {
@@ -4620,7 +4620,7 @@
       "slug": "alfamusic-pop-80",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/alfamusic-pop-80.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/alfamusic-pop-80.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-alfamusic_pop_80.jpg"
     },
     {
@@ -4633,7 +4633,7 @@
       "slug": "mtv",
       "status": "live",
       "playback_ok": true,
-      "m3u8": "https://rdcso.cc/mtv.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/mtv.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-mtv.jpg"
     }
   ],
@@ -4648,7 +4648,7 @@
       "slug": "canal-n",
       "status": "offline",
       "detail": "http_404",
-      "m3u8": "https://rdcso.cc/canal-n.m3u8",
+      "m3u8": "https://cdn.miakhalifa.shop/canal-n.m3u8",
       "logo_source": "https://www.redecanais.am/canais-de-tv/assets/imgs-videos/Canais/nv-canal_n.jpg"
     }
   ]
