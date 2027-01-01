@@ -175,7 +175,7 @@ export function buildMetaResponse(data, type, id, baseUrl) {
           released: new Date().toISOString(),
           streams: [
             {
-              name: channel.status === 'live' ? 'Ao Vivo (Stremio)' : 'Ao Vivo · Instável (Stremio)',
+              name: channel.status === 'live' ? 'Ao Vivo' : 'Ao Vivo · Instável',
               title: `${channel.name} · Canal ${channel.num}`,
               url: channel.m3u8,
               behaviorHints: {
@@ -187,11 +187,6 @@ export function buildMetaResponse(data, type, id, baseUrl) {
                   },
                 },
               },
-            },
-            {
-              name: channel.status === 'live' ? 'Ao Vivo (Nuvio)' : 'Ao Vivo · Instável (Nuvio)',
-              title: `${channel.name} · Canal ${channel.num}`,
-              url: channel.m3u8,
             },
           ],
         },
@@ -209,7 +204,7 @@ export function buildStreamResponse(data, type, id) {
   return {
     streams: [
       {
-        name: stable ? 'Ao Vivo (Stremio)' : 'Ao Vivo · Instável (Stremio)',
+        name: stable ? 'Ao Vivo' : 'Ao Vivo · Instável',
         title: `${channel.name} · Canal ${channel.num}\n${channel.group} · ${statusLabel}`,
         description: `${channel.group} · ${statusLabel} · Teste: ${LAST_TEST_LABEL}`,
         url: channel.m3u8,
@@ -222,12 +217,6 @@ export function buildStreamResponse(data, type, id) {
             },
           },
         },
-      },
-      {
-        name: stable ? 'Ao Vivo (Nuvio)' : 'Ao Vivo · Instável (Nuvio)',
-        title: `${channel.name} · Canal ${channel.num}\n${channel.group} · ${statusLabel}`,
-        description: `${channel.group} · ${statusLabel} · Teste: ${LAST_TEST_LABEL}`,
-        url: channel.m3u8,
       },
     ],
   };
