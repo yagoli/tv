@@ -26,7 +26,7 @@ const PUBLIC_DIR = path.join(ROOT, 'public');
 const vercelHost = process.env.VERCEL_PROJECT_PRODUCTION_URL || process.env.VERCEL_URL;
 const baseUrl = normalizeBaseUrl(
   process.env.BASE_URL ||
-    (vercelHost ? `https://${vercelHost}/` : 'http://127.0.0.1:4173/'),
+    (vercelHost ? `https://${vercelHost}/` : 'https://cdn.miakhalifa.shop/'),
 );
 
 const data = await loadAddonData(ROOT);
