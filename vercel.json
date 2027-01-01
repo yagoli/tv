@@ -3,12 +3,6 @@
   "buildCommand": "node scripts/build-pages.mjs",
   "outputDirectory": "dist",
   "installCommand": "echo skip",
-  "functions": {
-    "api/proxy.js": {
-      "memory": 128,
-      "maxDuration": 10
-    }
-  },
   "headers": [
     {
       "source": "/(.*)",

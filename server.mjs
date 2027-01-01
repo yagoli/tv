@@ -204,7 +204,7 @@ const server = http.createServer(async (req, res) => {
     if (rawParts[0] === 'stream' && rawParts.length === 3 && rawParts[2].endsWith('.json')) {
       const type = rawParts[1];
       const id = decodeURIComponent(rawParts[2].slice(0, -5));
-      const payload = buildStreamResponse(data, type, id, baseUrlFor(req));
+      const payload = buildStreamResponse(data, type, id);
       if (!payload) sendJson(req, res, 404, { error: 'stream_not_found' });
       else sendJson(req, res, 200, payload, 'public, max-age=300');
       return;
