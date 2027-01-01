@@ -178,6 +178,15 @@ export function buildMetaResponse(data, type, id, baseUrl) {
               name: channel.status === 'live' ? 'Ao Vivo' : 'Ao Vivo · Instável',
               title: `${channel.name} · Canal ${channel.num}`,
               url: channel.m3u8,
+              behaviorHints: {
+                notWebReady: true,
+                proxyHeaders: {
+                  request: {
+                    Referer: 'https://cdn.miakhalifa.shop/',
+                    Origin: 'https://cdn.miakhalifa.shop',
+                  },
+                },
+              },
             },
           ],
         },
@@ -199,6 +208,15 @@ export function buildStreamResponse(data, type, id) {
         title: `${channel.name} · Canal ${channel.num}\n${channel.group} · ${statusLabel}`,
         description: `${channel.group} · ${statusLabel} · Teste: ${LAST_TEST_LABEL}`,
         url: channel.m3u8,
+        behaviorHints: {
+          notWebReady: true,
+          proxyHeaders: {
+            request: {
+              Referer: 'https://cdn.miakhalifa.shop/',
+              Origin: 'https://cdn.miakhalifa.shop',
+            },
+          },
+        },
       },
     ],
   };
