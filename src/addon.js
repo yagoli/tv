@@ -175,7 +175,21 @@ export function buildMetaResponse(data, type, id, baseUrl) {
           released: new Date().toISOString(),
           streams: [
             {
-              name: channel.status === 'live' ? 'Ao Vivo' : 'Ao Vivo · Instável',
+              name: channel.status === 'live' ? 'Ao Vivo (Stremio)' : 'Ao Vivo · Instável (Stremio)',
+              title: `${channel.name} · Canal ${channel.num}`,
+              url: channel.m3u8,
+              behaviorHints: {
+                notWebReady: true,
+                proxyHeaders: {
+                  request: {
+                    Referer: 'https://cdn.miakhalifa.shop/',
+                    Origin: 'https://cdn.miakhalifa.shop',
+                  },
+                },
+              },
+            },
+            {
+              name: channel.status === 'live' ? 'Ao Vivo (Nuvio)' : 'Ao Vivo · Instável (Nuvio)',
               title: `${channel.name} · Canal ${channel.num}`,
               url: channel.m3u8,
             },
@@ -195,7 +209,22 @@ export function buildStreamResponse(data, type, id) {
   return {
     streams: [
       {
-        name: stable ? 'Ao Vivo' : 'Ao Vivo · Instável',
+        name: stable ? 'Ao Vivo (Stremio)' : 'Ao Vivo · Instável (Stremio)',
+        title: `${channel.name} · Canal ${channel.num}\n${channel.group} · ${statusLabel}`,
+        description: `${channel.group} · ${statusLabel} · Teste: ${LAST_TEST_LABEL}`,
+        url: channel.m3u8,
+        behaviorHints: {
+          notWebReady: true,
+          proxyHeaders: {
+            request: {
+              Referer: 'https://cdn.miakhalifa.shop/',
+              Origin: 'https://cdn.miakhalifa.shop',
+            },
+          },
+        },
+      },
+      {
+        name: stable ? 'Ao Vivo (Nuvio)' : 'Ao Vivo · Instável (Nuvio)',
         title: `${channel.name} · Canal ${channel.num}\n${channel.group} · ${statusLabel}`,
         description: `${channel.group} · ${statusLabel} · Teste: ${LAST_TEST_LABEL}`,
         url: channel.m3u8,
